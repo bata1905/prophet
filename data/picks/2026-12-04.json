@@ -10,17 +10,17 @@
     "abbr": "ATL",
     "name": "Atlanta Hawks",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
-    "score": "0"
+    "score": "107"
    },
    "away": {
     "id": "20",
     "abbr": "PHI",
     "name": "Philadelphia 76ers",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
-    "score": "0"
+    "score": "98"
    },
-   "state": "pre",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "season_type": 2,
    "league": "NBA",
    "picks": [
@@ -61,9 +61,9 @@
      ],
      "opp": "ATL",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 0.0,
+     "actual_min": 20,
+     "result": "Tutmadı"
     },
     {
      "player_id": "4432446",
@@ -104,9 +104,9 @@
      ],
      "opp": "ATL",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 4.0,
+     "actual_min": 12,
+     "result": "Tuttu"
     },
     {
      "player_id": "4431680",
@@ -147,9 +147,9 @@
      ],
      "opp": "PHI",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 2.0,
+     "actual_min": 28,
+     "result": "Tuttu"
     },
     {
      "player_id": "4397020",
@@ -188,9 +188,9 @@
      ],
      "opp": "PHI",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 0.0,
+     "actual_min": 4,
+     "result": "Tutmadı"
     },
     {
      "player_id": "5124612",
@@ -229,9 +229,9 @@
      ],
      "opp": "ATL",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 6.0,
+     "actual_min": 36,
+     "result": "Tuttu"
     },
     {
      "player_id": "4870562",
@@ -272,9 +272,9 @@
      ],
      "opp": "ATL",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 5.0,
+     "actual_min": 25,
+     "result": "Tuttu"
     },
     {
      "player_id": "4431714",
@@ -315,9 +315,9 @@
      ],
      "opp": "PHI",
      "confidence": "Orta Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 0,
+     "actual_min": 0,
+     "result": "İade"
     },
     {
      "player_id": "4869342",
@@ -356,9 +356,9 @@
      ],
      "opp": "PHI",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 10.0,
+     "actual_min": 38,
+     "result": "Tuttu"
     }
    ],
    "all": [],
@@ -375,7 +375,8 @@
      "model_total": 224.4,
      "model_margin": 2.6,
      "odds_open": 1.71,
-     "result": null
+     "result": "Tutmadı",
+     "final": "PHI 98 – 107 ATL"
     },
     {
      "kind": "total",
@@ -389,7 +390,8 @@
      "model_total": 224.4,
      "model_margin": 2.6,
      "odds_open": 1.51,
-     "result": null
+     "result": "Tuttu",
+     "final": "PHI 98 – 107 ATL"
     },
     {
      "kind": "total",
@@ -403,7 +405,8 @@
      "model_total": 224.4,
      "model_margin": 2.6,
      "odds_open": 1.63,
-     "result": null
+     "result": "Tutmadı",
+     "final": "PHI 98 – 107 ATL"
     },
     {
      "kind": "total",
@@ -417,7 +420,8 @@
      "model_total": 224.4,
      "model_margin": 2.6,
      "odds_open": 1.57,
-     "result": null
+     "result": "Tuttu",
+     "final": "PHI 98 – 107 ATL"
     },
     {
      "kind": "total",
@@ -431,7 +435,8 @@
      "model_total": 224.4,
      "model_margin": 2.6,
      "odds_open": 1.87,
-     "result": null
+     "result": "Tutmadı",
+     "final": "PHI 98 – 107 ATL"
     },
     {
      "kind": "total",
@@ -445,7 +450,8 @@
      "model_total": 224.4,
      "model_margin": 2.6,
      "odds_open": 1.39,
-     "result": null
+     "result": "Tuttu",
+     "final": "PHI 98 – 107 ATL"
     },
     {
      "kind": "total",
@@ -459,7 +465,8 @@
      "model_total": 224.4,
      "model_margin": 2.6,
      "odds_open": 1.56,
-     "result": null
+     "result": "Tutmadı",
+     "final": "PHI 98 – 107 ATL"
     },
     {
      "kind": "total",
@@ -473,7 +480,8 @@
      "model_total": 224.4,
      "model_margin": 2.6,
      "odds_open": 1.65,
-     "result": null
+     "result": "Tuttu",
+     "final": "PHI 98 – 107 ATL"
     },
     {
      "kind": "total",
@@ -487,7 +495,8 @@
      "model_total": 224.4,
      "model_margin": 2.6,
      "odds_open": 1.78,
-     "result": null
+     "result": "Tutmadı",
+     "final": "PHI 98 – 107 ATL"
     },
     {
      "kind": "total",
@@ -501,7 +510,8 @@
      "model_total": 224.4,
      "model_margin": 2.6,
      "odds_open": 1.45,
-     "result": null
+     "result": "Tuttu",
+     "final": "PHI 98 – 107 ATL"
     },
     {
      "kind": "total",
@@ -515,7 +525,8 @@
      "model_total": 224.4,
      "model_margin": 2.6,
      "odds_open": 1.5,
-     "result": null
+     "result": "Tutmadı",
+     "final": "PHI 98 – 107 ATL"
     },
     {
      "kind": "total",
@@ -529,7 +540,8 @@
      "model_total": 224.4,
      "model_margin": 2.6,
      "odds_open": 1.72,
-     "result": null
+     "result": "Tuttu",
+     "final": "PHI 98 – 107 ATL"
     },
     {
      "kind": "total",
@@ -543,7 +555,8 @@
      "model_total": 224.4,
      "model_margin": 2.6,
      "odds_open": 1.44,
-     "result": null
+     "result": "Tutmadı",
+     "final": "PHI 98 – 107 ATL"
     },
     {
      "kind": "total",
@@ -557,7 +570,8 @@
      "model_total": 224.4,
      "model_margin": 2.6,
      "odds_open": 1.81,
-     "result": null
+     "result": "Tuttu",
+     "final": "PHI 98 – 107 ATL"
     },
     {
      "kind": "spread",
@@ -571,7 +585,8 @@
      "model_total": 224.4,
      "model_margin": 2.6,
      "odds_open": 1.34,
-     "result": null
+     "result": "Tuttu",
+     "final": "PHI 98 – 107 ATL"
     },
     {
      "kind": "spread",
@@ -585,7 +600,8 @@
      "model_total": 224.4,
      "model_margin": 2.6,
      "odds_open": 1.99,
-     "result": null
+     "result": "Tutmadı",
+     "final": "PHI 98 – 107 ATL"
     },
     {
      "kind": "spread",
@@ -599,7 +615,8 @@
      "model_total": 224.4,
      "model_margin": 2.6,
      "odds_open": 1.55,
-     "result": null
+     "result": "Tuttu",
+     "final": "PHI 98 – 107 ATL"
     },
     {
      "kind": "spread",
@@ -613,7 +630,8 @@
      "model_total": 224.4,
      "model_margin": 2.6,
      "odds_open": 1.65,
-     "result": null
+     "result": "Tutmadı",
+     "final": "PHI 98 – 107 ATL"
     },
     {
      "kind": "spread",
@@ -627,7 +645,8 @@
      "model_total": 224.4,
      "model_margin": 2.6,
      "odds_open": 1.64,
-     "result": null
+     "result": "Tuttu",
+     "final": "PHI 98 – 107 ATL"
     },
     {
      "kind": "spread",
@@ -641,7 +660,8 @@
      "model_total": 224.4,
      "model_margin": 2.6,
      "odds_open": 1.56,
-     "result": null
+     "result": "Tutmadı",
+     "final": "PHI 98 – 107 ATL"
     },
     {
      "kind": "spread",
@@ -655,7 +675,8 @@
      "model_total": 224.4,
      "model_margin": 2.6,
      "odds_open": 1.46,
-     "result": null
+     "result": "Tuttu",
+     "final": "PHI 98 – 107 ATL"
     },
     {
      "kind": "spread",
@@ -669,7 +690,8 @@
      "model_total": 224.4,
      "model_margin": 2.6,
      "odds_open": 1.76,
-     "result": null
+     "result": "Tutmadı",
+     "final": "PHI 98 – 107 ATL"
     },
     {
      "kind": "spread",
@@ -683,7 +705,8 @@
      "model_total": 224.4,
      "model_margin": 2.6,
      "odds_open": 1.39,
-     "result": null
+     "result": "Tuttu",
+     "final": "PHI 98 – 107 ATL"
     },
     {
      "kind": "spread",
@@ -697,7 +720,8 @@
      "model_total": 224.4,
      "model_margin": 2.6,
      "odds_open": 1.87,
-     "result": null
+     "result": "Tutmadı",
+     "final": "PHI 98 – 107 ATL"
     },
     {
      "kind": "spread",
@@ -711,7 +735,8 @@
      "model_total": 224.4,
      "model_margin": 2.6,
      "odds_open": 1.82,
-     "result": null
+     "result": "Tuttu",
+     "final": "PHI 98 – 107 ATL"
     },
     {
      "kind": "spread",
@@ -725,7 +750,8 @@
      "model_total": 224.4,
      "model_margin": 2.6,
      "odds_open": 1.42,
-     "result": null
+     "result": "Tutmadı",
+     "final": "PHI 98 – 107 ATL"
     },
     {
      "kind": "spread",
@@ -739,7 +765,8 @@
      "model_total": 224.4,
      "model_margin": 2.6,
      "odds_open": 1.95,
-     "result": null
+     "result": "Tuttu",
+     "final": "PHI 98 – 107 ATL"
     },
     {
      "kind": "spread",
@@ -753,7 +780,8 @@
      "model_total": 224.4,
      "model_margin": 2.6,
      "odds_open": 1.35,
-     "result": null
+     "result": "Tutmadı",
+     "final": "PHI 98 – 107 ATL"
     }
    ],
    "game_bets": [],
@@ -778,8 +806,8 @@
      "prob_market": 0.4854,
      "prob_model": 0.592,
      "edge": 0.0226,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 8.0
     },
     {
      "player_id": "4870562",
@@ -791,8 +819,8 @@
      "prob_market": 0.4694,
      "prob_model": 0.642,
      "edge": 0.0379,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 5.0
     },
     {
      "player_id": "4870562",
@@ -804,8 +832,8 @@
      "prob_market": 0.3896,
      "prob_model": 0.6271,
      "edge": 0.0628,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 0.0
     },
     {
      "player_id": "4870562",
@@ -817,8 +845,8 @@
      "prob_market": 0.5421,
      "prob_model": 0.706,
      "edge": 0.0312,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 13.0
     },
     {
      "player_id": "4870562",
@@ -830,8 +858,8 @@
      "prob_market": 0.4797,
      "prob_model": 0.6438,
      "edge": 0.0352,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 13.0
     },
     {
      "player_id": "4870562",
@@ -843,8 +871,8 @@
      "prob_market": 0.4675,
      "prob_model": 0.6249,
      "edge": 0.0347,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 8.0
     },
     {
      "player_id": "4870562",
@@ -856,8 +884,8 @@
      "prob_market": 0.4579,
      "prob_model": 0.6913,
      "edge": 0.0525,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 5.0
     },
     {
      "player_id": "2581018",
@@ -869,8 +897,8 @@
      "prob_market": 0.4588,
      "prob_model": 0.4979,
      "edge": 0.0088,
-     "result": null,
-     "actual": null
+     "result": "Tutmadı",
+     "actual": 0.0
     },
     {
      "player_id": "2581018",
@@ -882,8 +910,8 @@
      "prob_market": 0.4167,
      "prob_model": 0.4703,
      "edge": 0.0133,
-     "result": null,
-     "actual": null
+     "result": "Tutmadı",
+     "actual": 0.0
     },
     {
      "player_id": "5124612",
@@ -895,8 +923,8 @@
      "prob_market": 0.5098,
      "prob_model": 0.6258,
      "edge": 0.0234,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 15.0
     },
     {
      "player_id": "5124612",
@@ -908,8 +936,8 @@
      "prob_market": 0.5754,
      "prob_model": 0.7455,
      "edge": 0.0305,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 6.0
     },
     {
      "player_id": "5124612",
@@ -921,8 +949,8 @@
      "prob_market": 0.4797,
      "prob_model": 0.6332,
      "edge": 0.033,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 6.0
     },
     {
      "player_id": "5124612",
@@ -934,8 +962,8 @@
      "prob_market": 0.5101,
      "prob_model": 0.5135,
      "edge": 0.0007,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 2.0
     },
     {
      "player_id": "5124612",
@@ -947,8 +975,8 @@
      "prob_market": 0.5049,
      "prob_model": 0.5616,
      "edge": 0.0116,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 27.0
     },
     {
      "player_id": "5124612",
@@ -960,8 +988,8 @@
      "prob_market": 0.5095,
      "prob_model": 0.5432,
      "edge": 0.0068,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 21.0
     },
     {
      "player_id": "5124612",
@@ -973,8 +1001,8 @@
      "prob_market": 0.4918,
      "prob_model": 0.6358,
      "edge": 0.0302,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 21.0
     },
     {
      "player_id": "5124612",
@@ -986,8 +1014,8 @@
      "prob_market": 0.4979,
      "prob_model": 0.5338,
      "edge": 0.0074,
-     "result": null,
-     "actual": null
+     "result": "Tutmadı",
+     "actual": 12.0
     },
     {
      "player_id": "3059318",
@@ -999,8 +1027,8 @@
      "prob_market": 0.4875,
      "prob_model": 0.5704,
      "edge": 0.0175,
-     "result": null,
-     "actual": null
+     "result": "Tutmadı",
+     "actual": 24.0
     },
     {
      "player_id": "3059318",
@@ -1012,8 +1040,8 @@
      "prob_market": 0.481,
      "prob_model": 0.4894,
      "edge": 0.0018,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 7.0
     },
     {
      "player_id": "3059318",
@@ -1025,8 +1053,8 @@
      "prob_market": 0.5101,
      "prob_model": 0.5747,
      "edge": 0.013,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 9.0
     },
     {
      "player_id": "3059318",
@@ -1038,8 +1066,8 @@
      "prob_market": 0.3941,
      "prob_model": 0.6415,
      "edge": 0.0647,
-     "result": null,
-     "actual": null
+     "result": "Tutmadı",
+     "actual": 2.0
     },
     {
      "player_id": "3059318",
@@ -1051,8 +1079,8 @@
      "prob_market": 0.5,
      "prob_model": 0.5413,
      "edge": 0.0085,
-     "result": null,
-     "actual": null
+     "result": "Tutmadı",
+     "actual": 40.0
     },
     {
      "player_id": "3059318",
@@ -1064,8 +1092,8 @@
      "prob_market": 0.4985,
      "prob_model": 0.5638,
      "edge": 0.0135,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 31.0
     },
     {
      "player_id": "3059318",
@@ -1077,8 +1105,8 @@
      "prob_market": 0.5071,
      "prob_model": 0.5386,
      "edge": 0.0064,
-     "result": null,
-     "actual": null
+     "result": "Tutmadı",
+     "actual": 33.0
     },
     {
      "player_id": "3059318",
@@ -1090,8 +1118,8 @@
      "prob_market": 0.4905,
      "prob_model": 0.5178,
      "edge": 0.0057,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 16.0
     },
     {
      "player_id": "1966",
@@ -1103,8 +1131,8 @@
      "prob_market": 0.517,
      "prob_model": 0.5553,
      "edge": 0.0076,
-     "result": null,
-     "actual": null
+     "result": "Tutmadı",
+     "actual": 28.0
     },
     {
      "player_id": "1966",
@@ -1116,8 +1144,8 @@
      "prob_market": 0.543,
      "prob_model": 0.7364,
      "edge": 0.0367,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 4.0
     },
     {
      "player_id": "1966",
@@ -1129,8 +1157,8 @@
      "prob_market": 0.5444,
      "prob_model": 0.7316,
      "edge": 0.0354,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 4.0
     },
     {
      "player_id": "1966",
@@ -1142,8 +1170,8 @@
      "prob_market": 0.4508,
      "prob_model": 0.5415,
      "edge": 0.0207,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 5.0
     },
     {
      "player_id": "1966",
@@ -1155,8 +1183,8 @@
      "prob_market": 0.488,
      "prob_model": 0.6355,
      "edge": 0.0311,
-     "result": null,
-     "actual": null
+     "result": "Tutmadı",
+     "actual": 36.0
     },
     {
      "player_id": "1966",
@@ -1168,8 +1196,8 @@
      "prob_market": 0.5,
      "prob_model": 0.6047,
      "edge": 0.0216,
-     "result": null,
-     "actual": null
+     "result": "Tutmadı",
+     "actual": 32.0
     },
     {
      "player_id": "1966",
@@ -1181,8 +1209,8 @@
      "prob_market": 0.4942,
      "prob_model": 0.5957,
      "edge": 0.0212,
-     "result": null,
-     "actual": null
+     "result": "Tutmadı",
+     "actual": 32.0
     },
     {
      "player_id": "1966",
@@ -1194,8 +1222,8 @@
      "prob_market": 0.4943,
      "prob_model": 0.7432,
      "edge": 0.0519,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 8.0
     },
     {
      "player_id": "4431678",
@@ -1207,8 +1235,8 @@
      "prob_market": 0.4905,
      "prob_model": 0.6,
      "edge": 0.023,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 15.0
     },
     {
      "player_id": "4431678",
@@ -1220,8 +1248,8 @@
      "prob_market": 0.4973,
      "prob_model": 0.6032,
      "edge": 0.0219,
-     "result": null,
-     "actual": null
+     "result": "Tutmadı",
+     "actual": 4.0
     },
     {
      "player_id": "4431678",
@@ -1233,8 +1261,8 @@
      "prob_market": 0.5294,
      "prob_model": 0.5531,
      "edge": 0.0046,
-     "result": null,
-     "actual": null
+     "result": "Tutmadı",
+     "actual": 4.0
     },
     {
      "player_id": "4431678",
@@ -1246,8 +1274,8 @@
      "prob_market": 0.5,
      "prob_model": 0.6083,
      "edge": 0.0223,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 23.0
     },
     {
      "player_id": "4431678",
@@ -1259,8 +1287,8 @@
      "prob_market": 0.5031,
      "prob_model": 0.6274,
      "edge": 0.0255,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 19.0
     },
     {
      "player_id": "4431678",
@@ -1272,8 +1300,8 @@
      "prob_market": 0.4922,
      "prob_model": 0.5791,
      "edge": 0.0182,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 19.0
     },
     {
      "player_id": "4431678",
@@ -1285,8 +1313,8 @@
      "prob_market": 0.5042,
      "prob_model": 0.5487,
      "edge": 0.0091,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 8.0
     },
     {
      "player_id": "4351851",
@@ -1298,8 +1326,8 @@
      "prob_market": 0.5047,
      "prob_model": 0.6153,
      "edge": 0.0226,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 0.0
     },
     {
      "player_id": "4351851",
@@ -1311,8 +1339,8 @@
      "prob_market": 0.3983,
      "prob_model": 0.4177,
      "edge": 0.005,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 2.0
     },
     {
      "player_id": "4351851",
@@ -1324,8 +1352,8 @@
      "prob_market": 0.493,
      "prob_model": 0.571,
      "edge": 0.0163,
-     "result": null,
-     "actual": null
+     "result": "Tutmadı",
+     "actual": 2.0
     },
     {
      "player_id": "4351851",
@@ -1337,8 +1365,8 @@
      "prob_market": 0.496,
      "prob_model": 0.5472,
      "edge": 0.0106,
-     "result": null,
-     "actual": null
+     "result": "Tutmadı",
+     "actual": 0.0
     },
     {
      "player_id": "4351851",
@@ -1350,8 +1378,8 @@
      "prob_market": 0.4276,
      "prob_model": 0.5136,
      "edge": 0.0207,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 2.0
     },
     {
      "player_id": "4278039",
@@ -1363,8 +1391,8 @@
      "prob_market": 0.515,
      "prob_model": 0.6869,
      "edge": 0.0344,
-     "result": null,
-     "actual": null
+     "result": "Tutmadı",
+     "actual": 21.0
     },
     {
      "player_id": "4278039",
@@ -1376,8 +1404,8 @@
      "prob_market": 0.5657,
      "prob_model": 0.641,
      "edge": 0.0137,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 3.0
     },
     {
      "player_id": "4278039",
@@ -1389,8 +1417,8 @@
      "prob_market": 0.4557,
      "prob_model": 0.4879,
      "edge": 0.0073,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 2.0
     },
     {
      "player_id": "4278039",
@@ -1402,8 +1430,8 @@
      "prob_market": 0.4991,
      "prob_model": 0.6859,
      "edge": 0.0386,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 26.0
     },
     {
      "player_id": "4278039",
@@ -1415,8 +1443,8 @@
      "prob_market": 0.4969,
      "prob_model": 0.683,
      "edge": 0.0386,
-     "result": null,
-     "actual": null
+     "result": "Tutmadı",
+     "actual": 24.0
     },
     {
      "player_id": "4278039",
@@ -1428,8 +1456,8 @@
      "prob_market": 0.5119,
      "prob_model": 0.687,
      "edge": 0.0352,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 23.0
     },
     {
      "player_id": "4278039",
@@ -1441,8 +1469,8 @@
      "prob_market": 0.5515,
      "prob_model": 0.6477,
      "edge": 0.018,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 5.0
     },
     {
      "player_id": "4869342",
@@ -1454,8 +1482,8 @@
      "prob_market": 0.4966,
      "prob_model": 0.6307,
      "edge": 0.0278,
-     "result": null,
-     "actual": null
+     "result": "Tutmadı",
+     "actual": 17.0
     },
     {
      "player_id": "4869342",
@@ -1467,8 +1495,8 @@
      "prob_market": 0.4562,
      "prob_model": 0.5078,
      "edge": 0.0117,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 10.0
     },
     {
      "player_id": "4869342",
@@ -1480,8 +1508,8 @@
      "prob_market": 0.4405,
      "prob_model": 0.4572,
      "edge": 0.0039,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 3.0
     },
     {
      "player_id": "4869342",
@@ -1493,8 +1521,8 @@
      "prob_market": 0.5915,
      "prob_model": 0.6512,
      "edge": 0.0104,
-     "result": null,
-     "actual": null
+     "result": "Tutmadı",
+     "actual": 1.0
     },
     {
      "player_id": "4869342",
@@ -1506,8 +1534,8 @@
      "prob_market": 0.5133,
      "prob_model": 0.5828,
      "edge": 0.014,
-     "result": null,
-     "actual": null
+     "result": "Tutmadı",
+     "actual": 30.0
     },
     {
      "player_id": "4869342",
@@ -1519,8 +1547,8 @@
      "prob_market": 0.5203,
      "prob_model": 0.5966,
      "edge": 0.0151,
-     "result": null,
-     "actual": null
+     "result": "Tutmadı",
+     "actual": 27.0
     },
     {
      "player_id": "4869342",
@@ -1532,8 +1560,8 @@
      "prob_market": 0.4899,
      "prob_model": 0.5976,
      "edge": 0.0226,
-     "result": null,
-     "actual": null
+     "result": "Tutmadı",
+     "actual": 20.0
     },
     {
      "player_id": "4869342",
@@ -1545,8 +1573,8 @@
      "prob_market": 0.4839,
      "prob_model": 0.4862,
      "edge": 0.0005,
-     "result": null,
-     "actual": null
+     "result": "Tutmadı",
+     "actual": 13.0
     },
     {
      "player_id": "4397020",
@@ -1558,8 +1586,8 @@
      "prob_market": 0.5101,
      "prob_model": 0.5322,
      "edge": 0.0045,
-     "result": null,
-     "actual": null
+     "result": "Tutmadı",
+     "actual": 3.0
     },
     {
      "player_id": "4397020",
@@ -1571,8 +1599,8 @@
      "prob_market": 0.5694,
      "prob_model": 0.5796,
      "edge": 0.0018,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 0.0
     },
     {
      "player_id": "4397020",
@@ -1584,8 +1612,8 @@
      "prob_market": 0.488,
      "prob_model": 0.5279,
      "edge": 0.0084,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 1.0
     },
     {
      "player_id": "4397020",
@@ -1597,8 +1625,8 @@
      "prob_market": 0.5101,
      "prob_model": 0.5139,
      "edge": 0.0008,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 3.0
     },
     {
      "player_id": "4397020",
@@ -1610,8 +1638,8 @@
      "prob_market": 0.5203,
      "prob_model": 0.5231,
      "edge": 0.0005,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 3.0
     },
     {
      "player_id": "4397020",
@@ -1623,8 +1651,8 @@
      "prob_market": 0.4675,
      "prob_model": 0.4685,
      "edge": 0.0002,
-     "result": null,
-     "actual": null
+     "result": "Tutmadı",
+     "actual": 3.0
     },
     {
      "player_id": "4397020",
@@ -1636,8 +1664,8 @@
      "prob_market": 0.5479,
      "prob_model": 0.5625,
      "edge": 0.0027,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 0.0
     },
     {
      "player_id": "5149077",
@@ -1649,8 +1677,8 @@
      "prob_market": 0.5254,
      "prob_model": 0.5983,
      "edge": 0.0143,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 4.0
     },
     {
      "player_id": "5149077",
@@ -1662,8 +1690,8 @@
      "prob_market": 0.5242,
      "prob_model": 0.5789,
      "edge": 0.0107,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 6.0
     },
     {
      "player_id": "5149077",
@@ -1675,8 +1703,8 @@
      "prob_market": 0.4367,
      "prob_model": 0.4447,
      "edge": 0.0019,
-     "result": null,
-     "actual": null
+     "result": "Tutmadı",
+     "actual": 9.0
     },
     {
      "player_id": "5149077",
@@ -1688,8 +1716,8 @@
      "prob_market": 0.5288,
      "prob_model": 0.6629,
      "edge": 0.0261,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 0.0
     },
     {
      "player_id": "5149077",
@@ -1701,8 +1729,8 @@
      "prob_market": 0.5203,
      "prob_model": 0.5656,
      "edge": 0.009,
-     "result": null,
-     "actual": null
+     "result": "Tutmadı",
+     "actual": 19.0
     },
     {
      "player_id": "5149077",
@@ -1714,8 +1742,8 @@
      "prob_market": 0.4713,
      "prob_model": 0.5047,
      "edge": 0.0073,
-     "result": null,
-     "actual": null
+     "result": "Tutmadı",
+     "actual": 10.0
     },
     {
      "player_id": "5149077",
@@ -1727,8 +1755,8 @@
      "prob_market": 0.5193,
      "prob_model": 0.5731,
      "edge": 0.0107,
-     "result": null,
-     "actual": null
+     "result": "Tutmadı",
+     "actual": 13.0
     },
     {
      "player_id": "5149077",
@@ -1740,8 +1768,8 @@
      "prob_market": 0.5244,
      "prob_model": 0.5361,
      "edge": 0.0023,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 15.0
     },
     {
      "player_id": "4701230",
@@ -1753,8 +1781,8 @@
      "prob_market": 0.4975,
      "prob_model": 0.5807,
      "edge": 0.0172,
-     "result": null,
-     "actual": null
+     "result": "Tutmadı",
+     "actual": 23.0
     },
     {
      "player_id": "4701230",
@@ -1766,8 +1794,8 @@
      "prob_market": 0.4629,
      "prob_model": 0.6573,
      "edge": 0.0433,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 9.0
     },
     {
      "player_id": "4701230",
@@ -1779,8 +1807,8 @@
      "prob_market": 0.4629,
      "prob_model": 0.6072,
      "edge": 0.0321,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 6.0
     },
     {
      "player_id": "4701230",
@@ -1792,8 +1820,8 @@
      "prob_market": 0.4928,
      "prob_model": 0.6582,
      "edge": 0.0346,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 38.0
     },
     {
      "player_id": "4701230",
@@ -1805,8 +1833,8 @@
      "prob_market": 0.5,
      "prob_model": 0.6381,
      "edge": 0.0284,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 32.0
     },
     {
      "player_id": "4701230",
@@ -1818,8 +1846,8 @@
      "prob_market": 0.4873,
      "prob_model": 0.6091,
      "edge": 0.0258,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 29.0
     },
     {
      "player_id": "4701230",
@@ -1831,8 +1859,8 @@
      "prob_market": 0.479,
      "prob_model": 0.6916,
      "edge": 0.0457,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 15.0
     },
     {
      "player_id": "4431680",
@@ -1844,8 +1872,8 @@
      "prob_market": 0.5144,
      "prob_model": 0.6386,
      "edge": 0.0249,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 10.0
     },
     {
      "player_id": "4431680",
@@ -1857,8 +1885,8 @@
      "prob_market": 0.5411,
      "prob_model": 0.7105,
      "edge": 0.0322,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 4.0
     },
     {
      "player_id": "4431680",
@@ -1870,8 +1898,8 @@
      "prob_market": 0.5246,
      "prob_model": 0.5885,
      "edge": 0.0125,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 2.0
     },
     {
      "player_id": "4431680",
@@ -1883,8 +1911,8 @@
      "prob_market": 0.4355,
      "prob_model": 0.5658,
      "edge": 0.0308,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 0.0
     },
     {
      "player_id": "4431680",
@@ -1896,8 +1924,8 @@
      "prob_market": 0.5095,
      "prob_model": 0.6916,
      "edge": 0.0368,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 16.0
     },
     {
      "player_id": "4431680",
@@ -1909,8 +1937,8 @@
      "prob_market": 0.4905,
      "prob_model": 0.6705,
      "edge": 0.0378,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 14.0
     },
     {
      "player_id": "4431680",
@@ -1922,8 +1950,8 @@
      "prob_market": 0.4797,
      "prob_model": 0.5989,
      "edge": 0.0256,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 12.0
     },
     {
      "player_id": "4431680",
@@ -1935,8 +1963,8 @@
      "prob_market": 0.4769,
      "prob_model": 0.6506,
      "edge": 0.0375,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 6.0
     },
     {
      "player_id": "4397183",
@@ -1948,8 +1976,8 @@
      "prob_market": 0.5192,
      "prob_model": 0.6813,
      "edge": 0.0322,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 18.0
     },
     {
      "player_id": "4397183",
@@ -1961,8 +1989,8 @@
      "prob_market": 0.4452,
      "prob_model": 0.4636,
      "edge": 0.0043,
-     "result": null,
-     "actual": null
+     "result": "Tutmadı",
+     "actual": 7.0
     },
     {
      "player_id": "4397183",
@@ -1974,8 +2002,8 @@
      "prob_market": 0.5101,
      "prob_model": 0.6283,
      "edge": 0.0239,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 28.0
     },
     {
      "player_id": "4397183",
@@ -1987,8 +2015,8 @@
      "prob_market": 0.5193,
      "prob_model": 0.6444,
      "edge": 0.0248,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 25.0
     },
     {
      "player_id": "4397183",
@@ -2000,8 +2028,8 @@
      "prob_market": 0.5101,
      "prob_model": 0.657,
      "edge": 0.0297,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 21.0
     },
     {
      "player_id": "4397183",
@@ -2013,8 +2041,8 @@
      "prob_market": 0.5255,
      "prob_model": 0.5473,
      "edge": 0.0043,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 10.0
     }
    ],
    "players": [
@@ -4894,17 +4922,17 @@
     "abbr": "DAL",
     "name": "Dallas Mavericks",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
-    "score": "0"
+    "score": "122"
    },
    "away": {
     "id": "24",
     "abbr": "SA",
     "name": "San Antonio Spurs",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
-    "score": "0"
+    "score": "129"
    },
-   "state": "pre",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "season_type": 2,
    "league": "NBA",
    "picks": [
@@ -4947,9 +4975,9 @@
      ],
      "opp": "DAL",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 1.0,
+     "actual_min": 21,
+     "result": "Tutmadı"
     },
     {
      "player_id": "4278594",
@@ -4990,9 +5018,9 @@
      ],
      "opp": "SA",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 1.0,
+     "actual_min": 5,
+     "result": "Tutmadı"
     },
     {
      "player_id": "4592479",
@@ -5033,9 +5061,9 @@
      ],
      "opp": "DAL",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 2.0,
+     "actual_min": 21,
+     "result": "Tutmadı"
     },
     {
      "player_id": "4896372",
@@ -5076,9 +5104,9 @@
      ],
      "opp": "SA",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 0.0,
+     "actual_min": 5,
+     "result": "Tutmadı"
     },
     {
      "player_id": "4896372",
@@ -5119,9 +5147,9 @@
      ],
      "opp": "SA",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 1.0,
+     "actual_min": 5,
+     "result": "Tutmadı"
     },
     {
      "player_id": "5041939",
@@ -5162,9 +5190,9 @@
      ],
      "opp": "SA",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 8.0,
+     "actual_min": 41,
+     "result": "Tuttu"
     },
     {
      "player_id": "3138160",
@@ -5205,9 +5233,9 @@
      ],
      "opp": "SA",
      "confidence": "Riskli",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 0,
+     "actual_min": 0,
+     "result": "İade"
     },
     {
      "player_id": "4278594",
@@ -5248,9 +5276,9 @@
      ],
      "opp": "SA",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 0.0,
+     "actual_min": 5,
+     "result": "Tutmadı"
     }
    ],
    "all": [],
@@ -5267,7 +5295,8 @@
      "model_total": 221.8,
      "model_margin": -2.2,
      "odds_open": 1.42,
-     "result": null
+     "result": "Tuttu",
+     "final": "SA 129 – 122 DAL"
     },
     {
      "kind": "total",
@@ -5281,7 +5310,8 @@
      "model_total": 221.8,
      "model_margin": -2.2,
      "odds_open": 1.83,
-     "result": null
+     "result": "Tutmadı",
+     "final": "SA 129 – 122 DAL"
     },
     {
      "kind": "total",
@@ -5295,7 +5325,8 @@
      "model_total": 221.8,
      "model_margin": -2.2,
      "odds_open": 1.5,
-     "result": null
+     "result": "Tuttu",
+     "final": "SA 129 – 122 DAL"
     },
     {
      "kind": "total",
@@ -5309,7 +5340,8 @@
      "model_total": 221.8,
      "model_margin": -2.2,
      "odds_open": 1.71,
-     "result": null
+     "result": "Tutmadı",
+     "final": "SA 129 – 122 DAL"
     },
     {
      "kind": "total",
@@ -5323,7 +5355,8 @@
      "model_total": 221.8,
      "model_margin": -2.2,
      "odds_open": 1.41,
-     "result": null
+     "result": "Tuttu",
+     "final": "SA 129 – 122 DAL"
     },
     {
      "kind": "total",
@@ -5337,7 +5370,8 @@
      "model_total": 221.8,
      "model_margin": -2.2,
      "odds_open": 1.85,
-     "result": null
+     "result": "Tutmadı",
+     "final": "SA 129 – 122 DAL"
     },
     {
      "kind": "total",
@@ -5351,7 +5385,8 @@
      "model_total": 221.8,
      "model_margin": -2.2,
      "odds_open": 1.39,
-     "result": null
+     "result": "Tuttu",
+     "final": "SA 129 – 122 DAL"
     },
     {
      "kind": "total",
@@ -5365,7 +5400,8 @@
      "model_total": 221.8,
      "model_margin": -2.2,
      "odds_open": 1.88,
-     "result": null
+     "result": "Tutmadı",
+     "final": "SA 129 – 122 DAL"
     },
     {
      "kind": "total",
@@ -5379,7 +5415,8 @@
      "model_total": 221.8,
      "model_margin": -2.2,
      "odds_open": 1.44,
-     "result": null
+     "result": "Tuttu",
+     "final": "SA 129 – 122 DAL"
     },
     {
      "kind": "total",
@@ -5393,7 +5430,8 @@
      "model_total": 221.8,
      "model_margin": -2.2,
      "odds_open": 1.79,
-     "result": null
+     "result": "Tutmadı",
+     "final": "SA 129 – 122 DAL"
     },
     {
      "kind": "total",
@@ -5407,7 +5445,8 @@
      "model_total": 221.8,
      "model_margin": -2.2,
      "odds_open": 1.57,
-     "result": null
+     "result": "Tuttu",
+     "final": "SA 129 – 122 DAL"
     },
     {
      "kind": "total",
@@ -5421,7 +5460,8 @@
      "model_total": 221.8,
      "model_margin": -2.2,
      "odds_open": 1.63,
-     "result": null
+     "result": "Tutmadı",
+     "final": "SA 129 – 122 DAL"
     },
     {
      "kind": "total",
@@ -5435,7 +5475,8 @@
      "model_total": 221.8,
      "model_margin": -2.2,
      "odds_open": 1.64,
-     "result": null
+     "result": "Tuttu",
+     "final": "SA 129 – 122 DAL"
     },
     {
      "kind": "total",
@@ -5449,7 +5490,8 @@
      "model_total": 221.8,
      "model_margin": -2.2,
      "odds_open": 1.56,
-     "result": null
+     "result": "Tutmadı",
+     "final": "SA 129 – 122 DAL"
     },
     {
      "kind": "total",
@@ -5463,7 +5505,8 @@
      "model_total": 221.8,
      "model_margin": -2.2,
      "odds_open": 1.72,
-     "result": null
+     "result": "Tuttu",
+     "final": "SA 129 – 122 DAL"
     },
     {
      "kind": "total",
@@ -5477,7 +5520,8 @@
      "model_total": 221.8,
      "model_margin": -2.2,
      "odds_open": 1.5,
-     "result": null
+     "result": "Tutmadı",
+     "final": "SA 129 – 122 DAL"
     },
     {
      "kind": "total",
@@ -5491,7 +5535,8 @@
      "model_total": 221.8,
      "model_margin": -2.2,
      "odds_open": 1.8,
-     "result": null
+     "result": "Tuttu",
+     "final": "SA 129 – 122 DAL"
     },
     {
      "kind": "total",
@@ -5505,7 +5550,8 @@
      "model_total": 221.8,
      "model_margin": -2.2,
      "odds_open": 1.44,
-     "result": null
+     "result": "Tutmadı",
+     "final": "SA 129 – 122 DAL"
     },
     {
      "kind": "spread",
@@ -5519,7 +5565,8 @@
      "model_total": 221.8,
      "model_margin": -2.2,
      "odds_open": 1.39,
-     "result": null
+     "result": "Tuttu",
+     "final": "SA 129 – 122 DAL"
     },
     {
      "kind": "spread",
@@ -5533,7 +5580,8 @@
      "model_total": 221.8,
      "model_margin": -2.2,
      "odds_open": 1.87,
-     "result": null
+     "result": "Tutmadı",
+     "final": "SA 129 – 122 DAL"
     },
     {
      "kind": "spread",
@@ -5547,7 +5595,8 @@
      "model_total": 221.8,
      "model_margin": -2.2,
      "odds_open": 1.32,
-     "result": null
+     "result": "Tuttu",
+     "final": "SA 129 – 122 DAL"
     },
     {
      "kind": "spread",
@@ -5561,7 +5610,8 @@
      "model_total": 221.8,
      "model_margin": -2.2,
      "odds_open": 2.02,
-     "result": null
+     "result": "Tutmadı",
+     "final": "SA 129 – 122 DAL"
     },
     {
      "kind": "spread",
@@ -5575,7 +5625,8 @@
      "model_total": 221.8,
      "model_margin": -2.2,
      "odds_open": 1.58,
-     "result": null
+     "result": "Tuttu",
+     "final": "SA 129 – 122 DAL"
     },
     {
      "kind": "spread",
@@ -5589,7 +5640,8 @@
      "model_total": 221.8,
      "model_margin": -2.2,
      "odds_open": 1.62,
-     "result": null
+     "result": "Tutmadı",
+     "final": "SA 129 – 122 DAL"
     },
     {
      "kind": "spread",
@@ -5603,7 +5655,8 @@
      "model_total": 221.8,
      "model_margin": -2.2,
      "odds_open": 1.34,
-     "result": null
+     "result": "Tuttu",
+     "final": "SA 129 – 122 DAL"
     },
     {
      "kind": "spread",
@@ -5617,7 +5670,8 @@
      "model_total": 221.8,
      "model_margin": -2.2,
      "odds_open": 2.0,
-     "result": null
+     "result": "Tutmadı",
+     "final": "SA 129 – 122 DAL"
     },
     {
      "kind": "spread",
@@ -5631,7 +5685,8 @@
      "model_total": 221.8,
      "model_margin": -2.2,
      "odds_open": 1.82,
-     "result": null
+     "result": "Tutmadı",
+     "final": "SA 129 – 122 DAL"
     },
     {
      "kind": "spread",
@@ -5645,7 +5700,8 @@
      "model_total": 221.8,
      "model_margin": -2.2,
      "odds_open": 1.42,
-     "result": null
+     "result": "Tuttu",
+     "final": "SA 129 – 122 DAL"
     },
     {
      "kind": "spread",
@@ -5659,7 +5715,8 @@
      "model_total": 221.8,
      "model_margin": -2.2,
      "odds_open": 1.7,
-     "result": null
+     "result": "Tuttu",
+     "final": "SA 129 – 122 DAL"
     },
     {
      "kind": "spread",
@@ -5673,7 +5730,8 @@
      "model_total": 221.8,
      "model_margin": -2.2,
      "odds_open": 1.51,
-     "result": null
+     "result": "Tutmadı",
+     "final": "SA 129 – 122 DAL"
     },
     {
      "kind": "spread",
@@ -5687,7 +5745,8 @@
      "model_total": 221.8,
      "model_margin": -2.2,
      "odds_open": 1.49,
-     "result": null
+     "result": "Tuttu",
+     "final": "SA 129 – 122 DAL"
     },
     {
      "kind": "spread",
@@ -5701,7 +5760,8 @@
      "model_total": 221.8,
      "model_margin": -2.2,
      "odds_open": 1.74,
-     "result": null
+     "result": "Tutmadı",
+     "final": "SA 129 – 122 DAL"
     },
     {
      "kind": "spread",
@@ -5715,7 +5775,8 @@
      "model_total": 221.8,
      "model_margin": -2.2,
      "odds_open": 1.99,
-     "result": null
+     "result": "Tutmadı",
+     "final": "SA 129 – 122 DAL"
     },
     {
      "kind": "spread",
@@ -5729,7 +5790,8 @@
      "model_total": 221.8,
      "model_margin": -2.2,
      "odds_open": 1.34,
-     "result": null
+     "result": "Tuttu",
+     "final": "SA 129 – 122 DAL"
     },
     {
      "kind": "team_total",
@@ -5743,7 +5805,8 @@
      "model_total": 221.8,
      "model_margin": -2.2,
      "odds_open": 1.41,
-     "result": null
+     "result": "Tuttu",
+     "final": "SA 129 – 122 DAL"
     },
     {
      "kind": "team_total",
@@ -5757,7 +5820,8 @@
      "model_total": 221.8,
      "model_margin": -2.2,
      "odds_open": 1.85,
-     "result": null
+     "result": "Tutmadı",
+     "final": "SA 129 – 122 DAL"
     },
     {
      "kind": "team_total",
@@ -5771,7 +5835,8 @@
      "model_total": 221.8,
      "model_margin": -2.2,
      "odds_open": 1.61,
-     "result": null
+     "result": "Tuttu",
+     "final": "SA 129 – 122 DAL"
     },
     {
      "kind": "team_total",
@@ -5785,7 +5850,8 @@
      "model_total": 221.8,
      "model_margin": -2.2,
      "odds_open": 1.59,
-     "result": null
+     "result": "Tutmadı",
+     "final": "SA 129 – 122 DAL"
     },
     {
      "kind": "team_total",
@@ -5799,7 +5865,8 @@
      "model_total": 221.8,
      "model_margin": -2.2,
      "odds_open": 1.5,
-     "result": null
+     "result": "Tuttu",
+     "final": "SA 129 – 122 DAL"
     },
     {
      "kind": "team_total",
@@ -5813,7 +5880,8 @@
      "model_total": 221.8,
      "model_margin": -2.2,
      "odds_open": 1.71,
-     "result": null
+     "result": "Tutmadı",
+     "final": "SA 129 – 122 DAL"
     },
     {
      "kind": "team_total",
@@ -5827,7 +5895,8 @@
      "model_total": 221.8,
      "model_margin": -2.2,
      "odds_open": 1.37,
-     "result": null
+     "result": "Tuttu",
+     "final": "SA 129 – 122 DAL"
     },
     {
      "kind": "team_total",
@@ -5841,7 +5910,8 @@
      "model_total": 221.8,
      "model_margin": -2.2,
      "odds_open": 1.93,
-     "result": null
+     "result": "Tutmadı",
+     "final": "SA 129 – 122 DAL"
     },
     {
      "kind": "team_total",
@@ -5855,7 +5925,8 @@
      "model_total": 221.8,
      "model_margin": -2.2,
      "odds_open": 1.37,
-     "result": null
+     "result": "Tuttu",
+     "final": "SA 129 – 122 DAL"
     },
     {
      "kind": "team_total",
@@ -5869,7 +5940,8 @@
      "model_total": 221.8,
      "model_margin": -2.2,
      "odds_open": 1.92,
-     "result": null
+     "result": "Tutmadı",
+     "final": "SA 129 – 122 DAL"
     },
     {
      "kind": "team_total",
@@ -5883,7 +5955,8 @@
      "model_total": 221.8,
      "model_margin": -2.2,
      "odds_open": 1.74,
-     "result": null
+     "result": "Tuttu",
+     "final": "SA 129 – 122 DAL"
     },
     {
      "kind": "team_total",
@@ -5897,7 +5970,8 @@
      "model_total": 221.8,
      "model_margin": -2.2,
      "odds_open": 1.48,
-     "result": null
+     "result": "Tutmadı",
+     "final": "SA 129 – 122 DAL"
     },
     {
      "kind": "team_total",
@@ -5911,7 +5985,8 @@
      "model_total": 221.8,
      "model_margin": -2.2,
      "odds_open": 1.88,
-     "result": null
+     "result": "Tuttu",
+     "final": "SA 129 – 122 DAL"
     },
     {
      "kind": "team_total",
@@ -5925,7 +6000,8 @@
      "model_total": 221.8,
      "model_margin": -2.2,
      "odds_open": 1.39,
-     "result": null
+     "result": "Tutmadı",
+     "final": "SA 129 – 122 DAL"
     },
     {
      "kind": "team_total",
@@ -5939,7 +6015,8 @@
      "model_total": 221.8,
      "model_margin": -2.2,
      "odds_open": 1.38,
-     "result": null
+     "result": "Tuttu",
+     "final": "SA 129 – 122 DAL"
     },
     {
      "kind": "team_total",
@@ -5953,7 +6030,8 @@
      "model_total": 221.8,
      "model_margin": -2.2,
      "odds_open": 1.91,
-     "result": null
+     "result": "Tutmadı",
+     "final": "SA 129 – 122 DAL"
     },
     {
      "kind": "team_total",
@@ -5967,7 +6045,8 @@
      "model_total": 221.8,
      "model_margin": -2.2,
      "odds_open": 1.6,
-     "result": null
+     "result": "Tuttu",
+     "final": "SA 129 – 122 DAL"
     },
     {
      "kind": "team_total",
@@ -5981,7 +6060,8 @@
      "model_total": 221.8,
      "model_margin": -2.2,
      "odds_open": 1.6,
-     "result": null
+     "result": "Tutmadı",
+     "final": "SA 129 – 122 DAL"
     },
     {
      "kind": "team_total",
@@ -5995,7 +6075,8 @@
      "model_total": 221.8,
      "model_margin": -2.2,
      "odds_open": 1.4,
-     "result": null
+     "result": "Tuttu",
+     "final": "SA 129 – 122 DAL"
     },
     {
      "kind": "team_total",
@@ -6009,7 +6090,8 @@
      "model_total": 221.8,
      "model_margin": -2.2,
      "odds_open": 1.86,
-     "result": null
+     "result": "Tutmadı",
+     "final": "SA 129 – 122 DAL"
     },
     {
      "kind": "team_total",
@@ -6023,7 +6105,8 @@
      "model_total": 221.8,
      "model_margin": -2.2,
      "odds_open": 1.5,
-     "result": null
+     "result": "Tuttu",
+     "final": "SA 129 – 122 DAL"
     },
     {
      "kind": "team_total",
@@ -6037,7 +6120,8 @@
      "model_total": 221.8,
      "model_margin": -2.2,
      "odds_open": 1.72,
-     "result": null
+     "result": "Tutmadı",
+     "final": "SA 129 – 122 DAL"
     },
     {
      "kind": "team_total",
@@ -6051,7 +6135,8 @@
      "model_total": 221.8,
      "model_margin": -2.2,
      "odds_open": 1.71,
-     "result": null
+     "result": "Tuttu",
+     "final": "SA 129 – 122 DAL"
     },
     {
      "kind": "team_total",
@@ -6065,7 +6150,8 @@
      "model_total": 221.8,
      "model_margin": -2.2,
      "odds_open": 1.5,
-     "result": null
+     "result": "Tutmadı",
+     "final": "SA 129 – 122 DAL"
     },
     {
      "kind": "team_total",
@@ -6079,7 +6165,8 @@
      "model_total": 221.8,
      "model_margin": -2.2,
      "odds_open": 1.84,
-     "result": null
+     "result": "Tuttu",
+     "final": "SA 129 – 122 DAL"
     },
     {
      "kind": "team_total",
@@ -6093,7 +6180,8 @@
      "model_total": 221.8,
      "model_margin": -2.2,
      "odds_open": 1.41,
-     "result": null
+     "result": "Tutmadı",
+     "final": "SA 129 – 122 DAL"
     }
    ],
    "game_bets": [],
@@ -6120,8 +6208,8 @@
      "prob_market": 0.4455,
      "prob_model": 0.5959,
      "edge": 0.0348,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 9.0
     },
     {
      "player_id": "4845367",
@@ -6133,8 +6221,8 @@
      "prob_market": 0.4817,
      "prob_model": 0.7059,
      "edge": 0.0479,
-     "result": null,
-     "actual": null
+     "result": "Tutmadı",
+     "actual": 27.0
     },
     {
      "player_id": "4845367",
@@ -6146,8 +6234,8 @@
      "prob_market": 0.4995,
      "prob_model": 0.7023,
      "edge": 0.0418,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 23.0
     },
     {
      "player_id": "4845367",
@@ -6159,8 +6247,8 @@
      "prob_market": 0.519,
      "prob_model": 0.6766,
      "edge": 0.0313,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 13.0
     },
     {
      "player_id": "4592479",
@@ -6172,8 +6260,8 @@
      "prob_market": 0.4769,
      "prob_model": 0.5397,
      "edge": 0.0136,
-     "result": null,
-     "actual": null
+     "result": "Tutmadı",
+     "actual": 6.0
     },
     {
      "player_id": "4592479",
@@ -6185,8 +6273,8 @@
      "prob_market": 0.4803,
      "prob_model": 0.4897,
      "edge": 0.002,
-     "result": null,
-     "actual": null
+     "result": "Tutmadı",
+     "actual": 2.0
     },
     {
      "player_id": "4592479",
@@ -6198,8 +6286,8 @@
      "prob_market": 0.4194,
      "prob_model": 0.4827,
      "edge": 0.0156,
-     "result": null,
-     "actual": null
+     "result": "Tutmadı",
+     "actual": 2.0
     },
     {
      "player_id": "4592479",
@@ -6211,8 +6299,8 @@
      "prob_market": 0.5,
      "prob_model": 0.5862,
      "edge": 0.0178,
-     "result": null,
-     "actual": null
+     "result": "Tutmadı",
+     "actual": 10.0
     },
     {
      "player_id": "4592479",
@@ -6224,8 +6312,8 @@
      "prob_market": 0.5147,
      "prob_model": 0.5804,
      "edge": 0.0131,
-     "result": null,
-     "actual": null
+     "result": "Tutmadı",
+     "actual": 8.0
     },
     {
      "player_id": "4592479",
@@ -6237,8 +6325,8 @@
      "prob_market": 0.4365,
      "prob_model": 0.4951,
      "edge": 0.0138,
-     "result": null,
-     "actual": null
+     "result": "Tutmadı",
+     "actual": 4.0
     },
     {
      "player_id": "4066259",
@@ -6250,8 +6338,8 @@
      "prob_market": 0.5096,
      "prob_model": 0.5678,
      "edge": 0.0118,
-     "result": null,
-     "actual": null
+     "result": "Tutmadı",
+     "actual": 19.0
     },
     {
      "player_id": "4066259",
@@ -6263,8 +6351,8 @@
      "prob_market": 0.5105,
      "prob_model": 0.5719,
      "edge": 0.0124,
-     "result": null,
-     "actual": null
+     "result": "Tutmadı",
+     "actual": 10.0
     },
     {
      "player_id": "4066259",
@@ -6276,8 +6364,8 @@
      "prob_market": 0.5497,
      "prob_model": 0.5762,
      "edge": 0.005,
-     "result": null,
-     "actual": null
+     "result": "Tutmadı",
+     "actual": 13.0
     },
     {
      "player_id": "4066259",
@@ -6289,8 +6377,8 @@
      "prob_market": 0.5,
      "prob_model": 0.5741,
      "edge": 0.0153,
-     "result": null,
-     "actual": null
+     "result": "Tutmadı",
+     "actual": 42.0
     },
     {
      "player_id": "4066259",
@@ -6302,8 +6390,8 @@
      "prob_market": 0.5197,
      "prob_model": 0.5995,
      "edge": 0.0158,
-     "result": null,
-     "actual": null
+     "result": "Tutmadı",
+     "actual": 29.0
     },
     {
      "player_id": "4066259",
@@ -6315,8 +6403,8 @@
      "prob_market": 0.4801,
      "prob_model": 0.5364,
      "edge": 0.0121,
-     "result": null,
-     "actual": null
+     "result": "Tutmadı",
+     "actual": 32.0
     },
     {
      "player_id": "4066259",
@@ -6328,8 +6416,8 @@
      "prob_market": 0.4694,
      "prob_model": 0.5281,
      "edge": 0.0129,
-     "result": null,
-     "actual": null
+     "result": "Tutmadı",
+     "actual": 23.0
     },
     {
      "player_id": "5037871",
@@ -6341,8 +6429,8 @@
      "prob_market": 0.5015,
      "prob_model": 0.6763,
      "edge": 0.0359,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 31.0
     },
     {
      "player_id": "5037871",
@@ -6354,8 +6442,8 @@
      "prob_market": 0.4878,
      "prob_model": 0.4957,
      "edge": 0.0016,
-     "result": null,
-     "actual": null
+     "result": "Tutmadı",
+     "actual": 4.0
     },
     {
      "player_id": "5037871",
@@ -6367,8 +6455,8 @@
      "prob_market": 0.6495,
      "prob_model": 0.6523,
      "edge": 0.0004,
-     "result": null,
-     "actual": null
+     "result": "Tutmadı",
+     "actual": 2.0
     },
     {
      "player_id": "5037871",
@@ -6380,8 +6468,8 @@
      "prob_market": 0.4887,
      "prob_model": 0.661,
      "edge": 0.0363,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 38.0
     },
     {
      "player_id": "5037871",
@@ -6393,8 +6481,8 @@
      "prob_market": 0.5,
      "prob_model": 0.691,
      "edge": 0.0394,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 34.0
     },
     {
      "player_id": "5037871",
@@ -6406,8 +6494,8 @@
      "prob_market": 0.4954,
      "prob_model": 0.6464,
      "edge": 0.0314,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 35.0
     },
     {
      "player_id": "5037871",
@@ -6419,8 +6507,8 @@
      "prob_market": 0.499,
      "prob_model": 0.5699,
      "edge": 0.0146,
-     "result": null,
-     "actual": null
+     "result": "Tutmadı",
+     "actual": 7.0
     },
     {
      "player_id": "4395723",
@@ -6432,8 +6520,8 @@
      "prob_market": 0.5172,
      "prob_model": 0.5694,
      "edge": 0.0104,
-     "result": null,
-     "actual": null
+     "result": "Tutmadı",
+     "actual": 8.0
     },
     {
      "player_id": "4395723",
@@ -6445,8 +6533,8 @@
      "prob_market": 0.564,
      "prob_model": 0.6135,
      "edge": 0.009,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 5.0
     },
     {
      "player_id": "4395723",
@@ -6458,8 +6546,8 @@
      "prob_market": 0.5136,
      "prob_model": 0.5278,
      "edge": 0.0028,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 0.0
     },
     {
      "player_id": "4395723",
@@ -6471,8 +6559,8 @@
      "prob_market": 0.5,
      "prob_model": 0.5159,
      "edge": 0.0033,
-     "result": null,
-     "actual": null
+     "result": "Tutmadı",
+     "actual": 13.0
     },
     {
      "player_id": "4395723",
@@ -6484,8 +6572,8 @@
      "prob_market": 0.5,
      "prob_model": 0.5268,
      "edge": 0.0055,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 9.0
     },
     {
      "player_id": "4395630",
@@ -6497,8 +6585,8 @@
      "prob_market": 0.485,
      "prob_model": 0.6061,
      "edge": 0.0257,
-     "result": null,
-     "actual": null
+     "result": "Tutmadı",
+     "actual": 7.0
     },
     {
      "player_id": "4395630",
@@ -6510,8 +6598,8 @@
      "prob_market": 0.4797,
      "prob_model": 0.6538,
      "edge": 0.0374,
-     "result": null,
-     "actual": null
+     "result": "Tutmadı",
+     "actual": 11.0
     },
     {
      "player_id": "4395630",
@@ -6523,8 +6611,8 @@
      "prob_market": 0.4899,
      "prob_model": 0.6426,
      "edge": 0.0321,
-     "result": null,
-     "actual": null
+     "result": "Tutmadı",
+     "actual": 9.0
     },
     {
      "player_id": "4395630",
@@ -6536,8 +6624,8 @@
      "prob_market": 0.4718,
      "prob_model": 0.6175,
      "edge": 0.0318,
-     "result": null,
-     "actual": null
+     "result": "Tutmadı",
+     "actual": 9.0
     },
     {
      "player_id": "4395630",
@@ -6549,8 +6637,8 @@
      "prob_market": 0.5101,
      "prob_model": 0.6753,
      "edge": 0.0334,
-     "result": null,
-     "actual": null
+     "result": "Tutmadı",
+     "actual": 4.0
     },
     {
      "player_id": "5104157",
@@ -6562,8 +6650,8 @@
      "prob_market": 0.5146,
      "prob_model": 0.6115,
      "edge": 0.0194,
-     "result": null,
-     "actual": null
+     "result": "Tutmadı",
+     "actual": 40.0
     },
     {
      "player_id": "5104157",
@@ -6575,8 +6663,8 @@
      "prob_market": 0.5062,
      "prob_model": 0.6696,
      "edge": 0.0333,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 6.0
     },
     {
      "player_id": "5104157",
@@ -6588,8 +6676,8 @@
      "prob_market": 0.488,
      "prob_model": 0.6176,
      "edge": 0.0273,
-     "result": null,
-     "actual": null
+     "result": "Tutmadı",
+     "actual": 48.0
     },
     {
      "player_id": "5104157",
@@ -6601,8 +6689,8 @@
      "prob_market": 0.4899,
      "prob_model": 0.6319,
      "edge": 0.0299,
-     "result": null,
-     "actual": null
+     "result": "Tutmadı",
+     "actual": 46.0
     },
     {
      "player_id": "5104157",
@@ -6614,8 +6702,8 @@
      "prob_market": 0.512,
      "prob_model": 0.5912,
      "edge": 0.0159,
-     "result": null,
-     "actual": null
+     "result": "Tutmadı",
+     "actual": 42.0
     },
     {
      "player_id": "5104157",
@@ -6627,8 +6715,8 @@
      "prob_market": 0.504,
      "prob_model": 0.6364,
      "edge": 0.027,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 8.0
     },
     {
      "player_id": "5041939",
@@ -6640,8 +6728,8 @@
      "prob_market": 0.526,
      "prob_model": 0.6153,
      "edge": 0.0175,
-     "result": null,
-     "actual": null
+     "result": "Tutmadı",
+     "actual": 38.0
     },
     {
      "player_id": "5041939",
@@ -6653,8 +6741,8 @@
      "prob_market": 0.4848,
      "prob_model": 0.549,
      "edge": 0.0136,
-     "result": null,
-     "actual": null
+     "result": "Tutmadı",
+     "actual": 7.0
     },
     {
      "player_id": "5041939",
@@ -6666,8 +6754,8 @@
      "prob_market": 0.4694,
      "prob_model": 0.5061,
      "edge": 0.0081,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 8.0
     },
     {
      "player_id": "5041939",
@@ -6679,8 +6767,8 @@
      "prob_market": 0.499,
      "prob_model": 0.5985,
      "edge": 0.0205,
-     "result": null,
-     "actual": null
+     "result": "Tutmadı",
+     "actual": 2.0
     },
     {
      "player_id": "5041939",
@@ -6692,8 +6780,8 @@
      "prob_market": 0.504,
      "prob_model": 0.589,
      "edge": 0.0174,
-     "result": null,
-     "actual": null
+     "result": "Tutmadı",
+     "actual": 53.0
     },
     {
      "player_id": "5041939",
@@ -6705,8 +6793,8 @@
      "prob_market": 0.4899,
      "prob_model": 0.5938,
      "edge": 0.0218,
-     "result": null,
-     "actual": null
+     "result": "Tutmadı",
+     "actual": 45.0
     },
     {
      "player_id": "5041939",
@@ -6718,8 +6806,8 @@
      "prob_market": 0.5,
      "prob_model": 0.5627,
      "edge": 0.0129,
-     "result": null,
-     "actual": null
+     "result": "Tutmadı",
+     "actual": 46.0
     },
     {
      "player_id": "5041939",
@@ -6731,8 +6819,8 @@
      "prob_market": 0.5203,
      "prob_model": 0.571,
      "edge": 0.01,
-     "result": null,
-     "actual": null
+     "result": "Tutmadı",
+     "actual": 15.0
     },
     {
      "player_id": "4278049",
@@ -6744,8 +6832,8 @@
      "prob_market": 0.5065,
      "prob_model": 0.5439,
      "edge": 0.0076,
-     "result": null,
-     "actual": null
+     "result": "Tutmadı",
+     "actual": 32.0
     },
     {
      "player_id": "4278049",
@@ -6757,8 +6845,8 @@
      "prob_market": 0.5554,
      "prob_model": 0.7513,
      "edge": 0.0363,
-     "result": null,
-     "actual": null
+     "result": "Tutmadı",
+     "actual": 11.0
     },
     {
      "player_id": "4278049",
@@ -6770,8 +6858,8 @@
      "prob_market": 0.4356,
      "prob_model": 0.4631,
      "edge": 0.0065,
-     "result": null,
-     "actual": null
+     "result": "Tutmadı",
+     "actual": 5.0
     },
     {
      "player_id": "4278049",
@@ -6783,8 +6871,8 @@
      "prob_market": 0.4922,
      "prob_model": 0.5977,
      "edge": 0.0221,
-     "result": null,
-     "actual": null
+     "result": "Tutmadı",
+     "actual": 48.0
     },
     {
      "player_id": "4278049",
@@ -6796,8 +6884,8 @@
      "prob_market": 0.4936,
      "prob_model": 0.5972,
      "edge": 0.0216,
-     "result": null,
-     "actual": null
+     "result": "Tutmadı",
+     "actual": 43.0
     },
     {
      "player_id": "4278049",
@@ -6809,8 +6897,8 @@
      "prob_market": 0.5076,
      "prob_model": 0.5447,
      "edge": 0.0075,
-     "result": null,
-     "actual": null
+     "result": "Tutmadı",
+     "actual": 37.0
     },
     {
      "player_id": "4278049",
@@ -6822,8 +6910,8 @@
      "prob_market": 0.5166,
      "prob_model": 0.743,
      "edge": 0.0451,
-     "result": null,
-     "actual": null
+     "result": "Tutmadı",
+     "actual": 16.0
     },
     {
      "player_id": "6442",
@@ -6835,8 +6923,8 @@
      "prob_market": 0.4914,
      "prob_model": 0.56,
      "edge": 0.0144,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 16.0
     },
     {
      "player_id": "6442",
@@ -6848,8 +6936,8 @@
      "prob_market": 0.5444,
      "prob_model": 0.5909,
      "edge": 0.0088,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 8.0
     },
     {
      "player_id": "6442",
@@ -6861,8 +6949,8 @@
      "prob_market": 0.5203,
      "prob_model": 0.5719,
      "edge": 0.0102,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 28.0
     },
     {
      "player_id": "6442",
@@ -6874,8 +6962,8 @@
      "prob_market": 0.4969,
      "prob_model": 0.5429,
      "edge": 0.0095,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 20.0
     },
     {
      "player_id": "6442",
@@ -6887,8 +6975,8 @@
      "prob_market": 0.4922,
      "prob_model": 0.5378,
      "edge": 0.0095,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 24.0
     },
     {
      "player_id": "6442",
@@ -6900,8 +6988,8 @@
      "prob_market": 0.5306,
      "prob_model": 0.5806,
      "edge": 0.0097,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 12.0
     },
     {
      "player_id": "4873153",
@@ -6913,8 +7001,8 @@
      "prob_market": 0.4831,
      "prob_model": 0.5006,
      "edge": 0.0037,
-     "result": null,
-     "actual": null
+     "result": "Tutmadı",
+     "actual": 4.0
     },
     {
      "player_id": "4873153",
@@ -6926,8 +7014,8 @@
      "prob_market": 0.4276,
      "prob_model": 0.4933,
      "edge": 0.0158,
-     "result": null,
-     "actual": null
+     "result": "Tutmadı",
+     "actual": 1.0
     },
     {
      "player_id": "4873153",
@@ -6939,8 +7027,8 @@
      "prob_market": 0.6812,
      "prob_model": 0.763,
      "edge": 0.0124,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 0.0
     },
     {
      "player_id": "4873153",
@@ -6952,8 +7040,8 @@
      "prob_market": 0.4899,
      "prob_model": 0.5395,
      "edge": 0.0104,
-     "result": null,
-     "actual": null
+     "result": "Tutmadı",
+     "actual": 6.0
     },
     {
      "player_id": "4873153",
@@ -6965,8 +7053,8 @@
      "prob_market": 0.5421,
      "prob_model": 0.5997,
      "edge": 0.0109,
-     "result": null,
-     "actual": null
+     "result": "Tutmadı",
+     "actual": 5.0
     },
     {
      "player_id": "4873153",
@@ -6978,8 +7066,8 @@
      "prob_market": 0.519,
      "prob_model": 0.5687,
      "edge": 0.0099,
-     "result": null,
-     "actual": null
+     "result": "Tutmadı",
+     "actual": 3.0
     },
     {
      "player_id": "4278594",
@@ -6991,8 +7079,8 @@
      "prob_market": 0.5203,
      "prob_model": 0.6924,
      "edge": 0.0341,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 0.0
     },
     {
      "player_id": "4278594",
@@ -7004,8 +7092,8 @@
      "prob_market": 0.4797,
      "prob_model": 0.574,
      "edge": 0.0203,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 1.0
     },
     {
      "player_id": "4278594",
@@ -7017,8 +7105,8 @@
      "prob_market": 0.4533,
      "prob_model": 0.5232,
      "edge": 0.0159,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 0.0
     },
     {
      "player_id": "4278594",
@@ -7030,8 +7118,8 @@
      "prob_market": 0.4297,
      "prob_model": 0.5424,
      "edge": 0.027,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 0.0
     },
     {
      "player_id": "4278594",
@@ -7043,8 +7131,8 @@
      "prob_market": 0.5218,
      "prob_model": 0.7456,
      "edge": 0.0442,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 1.0
     },
     {
      "player_id": "4278594",
@@ -7056,8 +7144,8 @@
      "prob_market": 0.4905,
      "prob_model": 0.648,
      "edge": 0.0331,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 1.0
     },
     {
      "player_id": "4278594",
@@ -7069,8 +7157,8 @@
      "prob_market": 0.5195,
      "prob_model": 0.7052,
      "edge": 0.0368,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 0.0
     },
     {
      "player_id": "4278594",
@@ -7082,8 +7170,8 @@
      "prob_market": 0.4917,
      "prob_model": 0.6228,
      "edge": 0.0274,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 1.0
     },
     {
      "player_id": "5211175",
@@ -7095,8 +7183,8 @@
      "prob_market": 0.4764,
      "prob_model": 0.5246,
      "edge": 0.0104,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 6.0
     },
     {
      "player_id": "5211175",
@@ -7108,8 +7196,8 @@
      "prob_market": 0.5,
      "prob_model": 0.5863,
      "edge": 0.0178,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 4.0
     },
     {
      "player_id": "5211175",
@@ -7121,8 +7209,8 @@
      "prob_market": 0.3604,
      "prob_model": 0.5287,
      "edge": 0.0481,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 0.0
     },
     {
      "player_id": "5211175",
@@ -7134,8 +7222,8 @@
      "prob_market": 0.481,
      "prob_model": 0.5721,
      "edge": 0.0195,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 12.0
     },
     {
      "player_id": "5211175",
@@ -7147,8 +7235,8 @@
      "prob_market": 0.4977,
      "prob_model": 0.5698,
      "edge": 0.0149,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 10.0
     },
     {
      "player_id": "5211175",
@@ -7160,8 +7248,8 @@
      "prob_market": 0.5294,
      "prob_model": 0.6064,
      "edge": 0.015,
-     "result": null,
-     "actual": null
+     "result": "Tuttu",
+     "actual": 8.0
     },
     {
      "player_id": "5211175",
@@ -7173,8 +7261,8 @@
      "prob_market": 0.4706,
      "prob_model": 0.5915,
      "edge": 0.0265,
-     "result": null,
-     "actual": null
+     "result": "Tutmadı",
+     "actual": 6.0
     },
     {
      "player_id": "4278078",
@@ -7186,8 +7274,8 @@
      "prob_market": 0.5203,
      "prob_model": 0.6698,
      "edge": 0.0296,
-     "result": null,
-     "actual": null
+     "result": "Tutmadı",
+     "actual": 18.0
     },
     {
      "player_id": "4278078",
@@ -7199,8 +7287,8 @@
      "prob_market": 0.5276,
      "prob_model": 0.6355,
      "edge": 0.0211,
-     "result": null,
-     "actual": null
+     "result": "Tutmadı",
+     "actual": 8.0
     },
     {
      "player_id": "4278078",
@@ -7212,8 +7300,8 @@
      "prob_market": 0.4306,
      "prob_model": 0.4981,
      "edge": 0.0161,
-     "result": null,
-     "actual": null
+     "result": "Tutmadı",
+     "actual": 4.0
     },
     {
      "player_id": "4278078",
@@ -7225,8 +7313,8 @@
      "prob_market": 0.5101,
      "prob_model": 0.6961,
      "edge": 0.0375,
-     "result": null,
-     "actual": null
+     "result": "Tutmadı",
+     "actual": 28.0
     },
     {
      "player_id": "4278078",
@@ -7238,8 +7326,8 @@
      "prob_market": 0.4899,
      "prob_model": 0.6542,
      "edge": 0.0345,
-     "result": null,
-     "actual": null
+     "result": "Tutmadı",
+     "actual": 26.0
     },
     {
      "player_id": "4278078",
@@ -7251,8 +7339,8 @@
      "prob_market": 0.4895,
      "prob_model": 0.659,
      "edge": 0.0357,
-     "result": null,
-     "actual": null
+     "result": "Tutmadı",
+     "actual": 20.0
     },
     {
      "player_id": "4278078",
@@ -7264,8 +7352,8 @@
      "prob_market": 0.4675,
      "prob_model": 0.6261,
      "edge": 0.0349,
-     "result": null,
-     "actual": null
+     "result": "Tutmadı",
+     "actual": 10.0
     }
    ],
    "players": [
@@ -16409,17 +16497,17 @@
     "abbr": "NHVN",
     "name": "New Haven Chargers",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2441.png",
-    "score": "0"
+    "score": "64"
    },
    "away": {
     "id": "171",
     "abbr": "COLU",
     "name": "Columbia Lions",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/171.png",
-    "score": "0"
+    "score": "79"
    },
-   "state": "pre",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "season_type": 2,
    "league": "NCAAB",
    "picks": [
@@ -16460,9 +16548,9 @@
      ],
      "opp": "COLU",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 2.0,
+     "actual_min": 40,
+     "result": "Tuttu"
     },
     {
      "player_id": "5241715",
@@ -16501,9 +16589,9 @@
      ],
      "opp": "NHVN",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 2.0,
+     "actual_min": 28,
+     "result": "Tuttu"
     },
     {
      "player_id": "5177700",
@@ -16538,9 +16626,9 @@
      "vs": null,
      "opp": "COLU",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 2.0,
+     "actual_min": 19,
+     "result": "Tutmadı"
     },
     {
      "player_id": "5241712",
@@ -16579,9 +16667,9 @@
      ],
      "opp": "NHVN",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 1.0,
+     "actual_min": 30,
+     "result": "Tutmadı"
     },
     {
      "player_id": "5177700",
@@ -16616,9 +16704,9 @@
      "vs": null,
      "opp": "COLU",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 3.0,
+     "actual_min": 19,
+     "result": "Tuttu"
     },
     {
      "player_id": "5313687",
@@ -16657,9 +16745,9 @@
      ],
      "opp": "NHVN",
      "confidence": "Orta Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 0,
+     "actual_min": 0,
+     "result": "İade"
     },
     {
      "player_id": "5313686",
@@ -16698,9 +16786,9 @@
      ],
      "opp": "NHVN",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 15.0,
+     "actual_min": 34,
+     "result": "Tuttu"
     },
     {
      "player_id": "5241715",
@@ -16739,9 +16827,9 @@
      ],
      "opp": "NHVN",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 4.0,
+     "actual_min": 28,
+     "result": "Tutmadı"
     }
    ],
    "all": [],
@@ -16758,7 +16846,8 @@
      "model_total": 142.3,
      "model_margin": 2.8,
      "odds_open": 1.63,
-     "result": null
+     "result": "Tuttu",
+     "final": "COLU 79 – 64 NHVN"
     },
     {
      "kind": "total",
@@ -16772,7 +16861,8 @@
      "model_total": 142.3,
      "model_margin": 2.8,
      "odds_open": 1.57,
-     "result": null
+     "result": "Tutmadı",
+     "final": "COLU 79 – 64 NHVN"
     },
     {
      "kind": "total",
@@ -16786,7 +16876,8 @@
      "model_total": 142.3,
      "model_margin": 2.8,
      "odds_open": 1.6,
-     "result": null
+     "result": "Tuttu",
+     "final": "COLU 79 – 64 NHVN"
     },
     {
      "kind": "total",
@@ -16800,7 +16891,8 @@
      "model_total": 142.3,
      "model_margin": 2.8,
      "odds_open": 1.59,
-     "result": null
+     "result": "Tutmadı",
+     "final": "COLU 79 – 64 NHVN"
     },
     {
      "kind": "total",
@@ -16814,7 +16906,8 @@
      "model_total": 142.3,
      "model_margin": 2.8,
      "odds_open": 1.62,
-     "result": null
+     "result": "Tuttu",
+     "final": "COLU 79 – 64 NHVN"
     },
     {
      "kind": "total",
@@ -16828,7 +16921,8 @@
      "model_total": 142.3,
      "model_margin": 2.8,
      "odds_open": 1.58,
-     "result": null
+     "result": "Tutmadı",
+     "final": "COLU 79 – 64 NHVN"
     },
     {
      "kind": "total",
@@ -16842,7 +16936,8 @@
      "model_total": 142.3,
      "model_margin": 2.8,
      "odds_open": 1.6,
-     "result": null
+     "result": "Tuttu",
+     "final": "COLU 79 – 64 NHVN"
     },
     {
      "kind": "total",
@@ -16856,7 +16951,8 @@
      "model_total": 142.3,
      "model_margin": 2.8,
      "odds_open": 1.6,
-     "result": null
+     "result": "Tutmadı",
+     "final": "COLU 79 – 64 NHVN"
     },
     {
      "kind": "spread",
@@ -16870,7 +16966,8 @@
      "model_total": 142.3,
      "model_margin": 2.8,
      "odds_open": 1.57,
-     "result": null
+     "result": "Tutmadı",
+     "final": "COLU 79 – 64 NHVN"
     },
     {
      "kind": "spread",
@@ -16884,7 +16981,8 @@
      "model_total": 142.3,
      "model_margin": 2.8,
      "odds_open": 1.64,
-     "result": null
+     "result": "Tuttu",
+     "final": "COLU 79 – 64 NHVN"
     },
     {
      "kind": "spread",
@@ -16898,7 +16996,8 @@
      "model_total": 142.3,
      "model_margin": 2.8,
      "odds_open": 1.55,
-     "result": null
+     "result": "Tutmadı",
+     "final": "COLU 79 – 64 NHVN"
     },
     {
      "kind": "spread",
@@ -16912,7 +17011,8 @@
      "model_total": 142.3,
      "model_margin": 2.8,
      "odds_open": 1.65,
-     "result": null
+     "result": "Tuttu",
+     "final": "COLU 79 – 64 NHVN"
     }
    ],
    "game_bets": [],
@@ -17953,17 +18053,17 @@
     "abbr": "TNST",
     "name": "Tennessee State Tigers",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2634.png",
-    "score": "0"
+    "score": "64"
    },
    "away": {
     "id": "2755",
     "abbr": "GRAM",
     "name": "Grambling Tigers",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2755.png",
-    "score": "0"
+    "score": "56"
    },
-   "state": "pre",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "season_type": 2,
    "league": "NCAAB",
    "picks": [
@@ -18001,9 +18101,9 @@
      "vs": null,
      "opp": "TNST",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 3.0,
+     "actual_min": 22,
+     "result": "Tutmadı"
     },
     {
      "player_id": "5247673",
@@ -18038,9 +18138,9 @@
      "vs": null,
      "opp": "TNST",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 2.0,
+     "actual_min": 36,
+     "result": "Tuttu"
     },
     {
      "player_id": "5462534",
@@ -18074,9 +18174,9 @@
      "vs": null,
      "opp": "TNST",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 3.0,
+     "actual_min": 14,
+     "result": "Tutmadı"
     },
     {
      "player_id": "4845369",
@@ -18115,9 +18215,9 @@
      ],
      "opp": "GRAM",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 3.0,
+     "actual_min": 37,
+     "result": "Tutmadı"
     },
     {
      "player_id": "5243369",
@@ -18153,9 +18253,9 @@
      "vs": null,
      "opp": "TNST",
      "confidence": "Orta Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 2.0,
+     "actual_min": 9,
+     "result": "Tutmadı"
     },
     {
      "player_id": "5314748",
@@ -18191,9 +18291,9 @@
      "vs": null,
      "opp": "TNST",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 8.0,
+     "actual_min": 30,
+     "result": "Tuttu"
     },
     {
      "player_id": "4845369",
@@ -18232,9 +18332,9 @@
      ],
      "opp": "GRAM",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 24.0,
+     "actual_min": 37,
+     "result": "Tuttu"
     },
     {
      "player_id": "5462534",
@@ -18268,9 +18368,9 @@
      "vs": null,
      "opp": "TNST",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 3.0,
+     "actual_min": 14,
+     "result": "Tutmadı"
     }
    ],
    "all": [],
@@ -18287,7 +18387,8 @@
      "model_total": 155.0,
      "model_margin": -3.2,
      "odds_open": 1.59,
-     "result": null
+     "result": "Tutmadı",
+     "final": "GRAM 56 – 64 TNST"
     },
     {
      "kind": "total",
@@ -18301,7 +18402,8 @@
      "model_total": 155.0,
      "model_margin": -3.2,
      "odds_open": 1.61,
-     "result": null
+     "result": "Tuttu",
+     "final": "GRAM 56 – 64 TNST"
     },
     {
      "kind": "total",
@@ -18315,7 +18417,8 @@
      "model_total": 155.0,
      "model_margin": -3.2,
      "odds_open": 1.6,
-     "result": null
+     "result": "Tutmadı",
+     "final": "GRAM 56 – 64 TNST"
     },
     {
      "kind": "total",
@@ -18329,7 +18432,8 @@
      "model_total": 155.0,
      "model_margin": -3.2,
      "odds_open": 1.6,
-     "result": null
+     "result": "Tuttu",
+     "final": "GRAM 56 – 64 TNST"
     },
     {
      "kind": "spread",
@@ -18343,7 +18447,8 @@
      "model_total": 155.0,
      "model_margin": -3.2,
      "odds_open": 1.62,
-     "result": null
+     "result": "Tuttu",
+     "final": "GRAM 56 – 64 TNST"
     },
     {
      "kind": "spread",
@@ -18357,7 +18462,8 @@
      "model_total": 155.0,
      "model_margin": -3.2,
      "odds_open": 1.58,
-     "result": null
+     "result": "Tutmadı",
+     "final": "GRAM 56 – 64 TNST"
     },
     {
      "kind": "spread",
@@ -18371,7 +18477,8 @@
      "model_total": 155.0,
      "model_margin": -3.2,
      "odds_open": 1.58,
-     "result": null
+     "result": "Tuttu",
+     "final": "GRAM 56 – 64 TNST"
     },
     {
      "kind": "spread",
@@ -18385,7 +18492,8 @@
      "model_total": 155.0,
      "model_margin": -3.2,
      "odds_open": 1.62,
-     "result": null
+     "result": "Tutmadı",
+     "final": "GRAM 56 – 64 TNST"
     }
    ],
    "game_bets": [],
@@ -19271,17 +19379,17 @@
     "abbr": "BRY",
     "name": "Bryant Bulldogs",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2803.png",
-    "score": "0"
+    "score": "64"
    },
    "away": {
     "id": "225",
     "abbr": "BRWN",
     "name": "Brown Bears",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/225.png",
-    "score": "0"
+    "score": "67"
    },
-   "state": "pre",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "season_type": 2,
    "league": "NCAAB",
    "picks": [
@@ -19319,9 +19427,9 @@
      "vs": null,
      "opp": "BRY",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 0.0,
+     "actual_min": 12,
+     "result": "Tutmadı"
     },
     {
      "player_id": "5312601",
@@ -19360,9 +19468,9 @@
      ],
      "opp": "BRY",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 0.0,
+     "actual_min": 24,
+     "result": "Tutmadı"
     },
     {
      "player_id": "5457695",
@@ -19398,9 +19506,9 @@
      "vs": null,
      "opp": "BRWN",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 1.0,
+     "actual_min": 30,
+     "result": "Tuttu"
     },
     {
      "player_id": "4873101",
@@ -19439,9 +19547,9 @@
      ],
      "opp": "BRY",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 8.0,
+     "actual_min": 34,
+     "result": "Tuttu"
     },
     {
      "player_id": "5314320",
@@ -19477,9 +19585,9 @@
      "vs": null,
      "opp": "BRWN",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 7.0,
+     "actual_min": 32,
+     "result": "Tuttu"
     },
     {
      "player_id": "5312599",
@@ -19518,9 +19626,9 @@
      ],
      "opp": "BRY",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 1.0,
+     "actual_min": 15,
+     "result": "Tuttu"
     },
     {
      "player_id": "5312601",
@@ -19559,9 +19667,9 @@
      ],
      "opp": "BRY",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 4.0,
+     "actual_min": 24,
+     "result": "Tuttu"
     },
     {
      "player_id": "5312599",
@@ -19600,9 +19708,9 @@
      ],
      "opp": "BRY",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 8.0,
+     "actual_min": 15,
+     "result": "Tuttu"
     }
    ],
    "all": [],
@@ -19619,7 +19727,8 @@
      "model_total": 146.5,
      "model_margin": 3.2,
      "odds_open": 1.57,
-     "result": null
+     "result": "Tutmadı",
+     "final": "BRWN 67 – 64 BRY"
     },
     {
      "kind": "total",
@@ -19633,7 +19742,8 @@
      "model_total": 146.5,
      "model_margin": 3.2,
      "odds_open": 1.63,
-     "result": null
+     "result": "Tuttu",
+     "final": "BRWN 67 – 64 BRY"
     },
     {
      "kind": "total",
@@ -19647,7 +19757,8 @@
      "model_total": 146.5,
      "model_margin": 3.2,
      "odds_open": 1.63,
-     "result": null
+     "result": "Tutmadı",
+     "final": "BRWN 67 – 64 BRY"
     },
     {
      "kind": "total",
@@ -19661,7 +19772,8 @@
      "model_total": 146.5,
      "model_margin": 3.2,
      "odds_open": 1.57,
-     "result": null
+     "result": "Tuttu",
+     "final": "BRWN 67 – 64 BRY"
     },
     {
      "kind": "total",
@@ -19675,7 +19787,8 @@
      "model_total": 146.5,
      "model_margin": 3.2,
      "odds_open": 1.59,
-     "result": null
+     "result": "Tutmadı",
+     "final": "BRWN 67 – 64 BRY"
     },
     {
      "kind": "total",
@@ -19689,7 +19802,8 @@
      "model_total": 146.5,
      "model_margin": 3.2,
      "odds_open": 1.61,
-     "result": null
+     "result": "Tuttu",
+     "final": "BRWN 67 – 64 BRY"
     },
     {
      "kind": "spread",
@@ -19703,7 +19817,8 @@
      "model_total": 146.5,
      "model_margin": 3.2,
      "odds_open": 1.64,
-     "result": null
+     "result": "Tutmadı",
+     "final": "BRWN 67 – 64 BRY"
     },
     {
      "kind": "spread",
@@ -19717,7 +19832,8 @@
      "model_total": 146.5,
      "model_margin": 3.2,
      "odds_open": 1.57,
-     "result": null
+     "result": "Tuttu",
+     "final": "BRWN 67 – 64 BRY"
     },
     {
      "kind": "spread",
@@ -19731,7 +19847,8 @@
      "model_total": 146.5,
      "model_margin": 3.2,
      "odds_open": 1.54,
-     "result": null
+     "result": "Tutmadı",
+     "final": "BRWN 67 – 64 BRY"
     },
     {
      "kind": "spread",
@@ -19745,7 +19862,8 @@
      "model_total": 146.5,
      "model_margin": 3.2,
      "odds_open": 1.66,
-     "result": null
+     "result": "Tuttu",
+     "final": "BRWN 67 – 64 BRY"
     }
    ],
    "game_bets": [],
@@ -20799,17 +20917,17 @@
     "abbr": "NIA",
     "name": "Niagara Purple Eagles",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/315.png",
-    "score": "0"
+    "score": "71"
    },
    "away": {
     "id": "116",
     "abbr": "MSM",
     "name": "Mount St. Mary's Mountaineers",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/116.png",
-    "score": "0"
+    "score": "64"
    },
-   "state": "pre",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "season_type": 2,
    "league": "NCAAB",
    "picks": [
@@ -20845,9 +20963,9 @@
      "vs": null,
      "opp": "MSM",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 0.0,
+     "actual_min": 22,
+     "result": "Tutmadı"
     },
     {
      "player_id": "5107325",
@@ -20886,9 +21004,9 @@
      ],
      "opp": "NIA",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 7.0,
+     "actual_min": 33,
+     "result": "Tuttu"
     },
     {
      "player_id": "5106806",
@@ -20924,9 +21042,9 @@
      "vs": null,
      "opp": "MSM",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 5.0,
+     "actual_min": 38,
+     "result": "Tuttu"
     },
     {
      "player_id": "5108150",
@@ -20962,9 +21080,9 @@
      "vs": null,
      "opp": "MSM",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 1.0,
+     "actual_min": 22,
+     "result": "Tuttu"
     },
     {
      "player_id": "5455051",
@@ -20998,9 +21116,9 @@
      "vs": null,
      "opp": "MSM",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 3.0,
+     "actual_min": 30,
+     "result": "Tuttu"
     },
     {
      "player_id": "5315578",
@@ -21036,9 +21154,9 @@
      "vs": null,
      "opp": "MSM",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 4.0,
+     "actual_min": 31,
+     "result": "Tuttu"
     },
     {
      "player_id": "5455046",
@@ -21072,9 +21190,9 @@
      "vs": null,
      "opp": "MSM",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 6.0,
+     "actual_min": 26,
+     "result": "Tutmadı"
     },
     {
      "player_id": "5455051",
@@ -21108,9 +21226,9 @@
      "vs": null,
      "opp": "MSM",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 14.0,
+     "actual_min": 30,
+     "result": "Tuttu"
     }
    ],
    "all": [],
@@ -21127,7 +21245,8 @@
      "model_total": 150.2,
      "model_margin": 3.2,
      "odds_open": 1.57,
-     "result": null
+     "result": "Tutmadı",
+     "final": "MSM 64 – 71 NIA"
     },
     {
      "kind": "total",
@@ -21141,7 +21260,8 @@
      "model_total": 150.2,
      "model_margin": 3.2,
      "odds_open": 1.63,
-     "result": null
+     "result": "Tuttu",
+     "final": "MSM 64 – 71 NIA"
     },
     {
      "kind": "total",
@@ -21155,7 +21275,8 @@
      "model_total": 150.2,
      "model_margin": 3.2,
      "odds_open": 1.57,
-     "result": null
+     "result": "Tutmadı",
+     "final": "MSM 64 – 71 NIA"
     },
     {
      "kind": "total",
@@ -21169,7 +21290,8 @@
      "model_total": 150.2,
      "model_margin": 3.2,
      "odds_open": 1.63,
-     "result": null
+     "result": "Tuttu",
+     "final": "MSM 64 – 71 NIA"
     },
     {
      "kind": "total",
@@ -21183,7 +21305,8 @@
      "model_total": 150.2,
      "model_margin": 3.2,
      "odds_open": 1.62,
-     "result": null
+     "result": "Tutmadı",
+     "final": "MSM 64 – 71 NIA"
     },
     {
      "kind": "total",
@@ -21197,7 +21320,8 @@
      "model_total": 150.2,
      "model_margin": 3.2,
      "odds_open": 1.58,
-     "result": null
+     "result": "Tuttu",
+     "final": "MSM 64 – 71 NIA"
     },
     {
      "kind": "total",
@@ -21211,7 +21335,8 @@
      "model_total": 150.2,
      "model_margin": 3.2,
      "odds_open": 1.63,
-     "result": null
+     "result": "Tutmadı",
+     "final": "MSM 64 – 71 NIA"
     },
     {
      "kind": "total",
@@ -21225,7 +21350,8 @@
      "model_total": 150.2,
      "model_margin": 3.2,
      "odds_open": 1.57,
-     "result": null
+     "result": "Tuttu",
+     "final": "MSM 64 – 71 NIA"
     },
     {
      "kind": "spread",
@@ -21239,7 +21365,8 @@
      "model_total": 150.2,
      "model_margin": 3.2,
      "odds_open": 1.6,
-     "result": null
+     "result": "Tuttu",
+     "final": "MSM 64 – 71 NIA"
     },
     {
      "kind": "spread",
@@ -21253,7 +21380,8 @@
      "model_total": 150.2,
      "model_margin": 3.2,
      "odds_open": 1.6,
-     "result": null
+     "result": "Tutmadı",
+     "final": "MSM 64 – 71 NIA"
     },
     {
      "kind": "spread",
@@ -21267,7 +21395,8 @@
      "model_total": 150.2,
      "model_margin": 3.2,
      "odds_open": 1.55,
-     "result": null
+     "result": "Tuttu",
+     "final": "MSM 64 – 71 NIA"
     },
     {
      "kind": "spread",
@@ -21281,7 +21410,8 @@
      "model_total": 150.2,
      "model_margin": 3.2,
      "odds_open": 1.66,
-     "result": null
+     "result": "Tutmadı",
+     "final": "MSM 64 – 71 NIA"
     }
    ],
    "game_bets": [],
@@ -22198,17 +22328,17 @@
     "abbr": "ILL",
     "name": "Illinois Fighting Illini",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/356.png",
-    "score": "0"
+    "score": "90"
    },
    "away": {
     "id": "41",
     "abbr": "CONN",
     "name": "UConn Huskies",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/41.png",
-    "score": "0"
+    "score": "68"
    },
-   "state": "pre",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "season_type": 2,
    "league": "NCAAB",
    "picks": [
@@ -22249,9 +22379,9 @@
      ],
      "opp": "ILL",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 2.0,
+     "actual_min": 29,
+     "result": "Tuttu"
     },
     {
      "player_id": "5311832",
@@ -22290,9 +22420,9 @@
      ],
      "opp": "CONN",
      "confidence": "Orta Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 4.0,
+     "actual_min": 19,
+     "result": "Tuttu"
     },
     {
      "player_id": "4895753",
@@ -22331,9 +22461,9 @@
      ],
      "opp": "ILL",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 0.0,
+     "actual_min": 26,
+     "result": "Tutmadı"
     },
     {
      "player_id": "5307569",
@@ -22366,9 +22496,9 @@
      "vs": null,
      "opp": "CONN",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 5.0,
+     "actual_min": 32,
+     "result": "Tuttu"
     },
     {
      "player_id": "5346752",
@@ -22402,9 +22532,9 @@
      "vs": null,
      "opp": "CONN",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 1.0,
+     "actual_min": 18,
+     "result": "Tuttu"
     },
     {
      "player_id": "5325990",
@@ -22438,9 +22568,9 @@
      "vs": null,
      "opp": "CONN",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 2.0,
+     "actual_min": 30,
+     "result": "Tutmadı"
     },
     {
      "player_id": "5175007",
@@ -22479,9 +22609,9 @@
      ],
      "opp": "CONN",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 3.0,
+     "actual_min": 26,
+     "result": "Tuttu"
     },
     {
      "player_id": "4895753",
@@ -22520,9 +22650,9 @@
      ],
      "opp": "ILL",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 2.0,
+     "actual_min": 26,
+     "result": "Tutmadı"
     }
    ],
    "all": [],
@@ -22539,7 +22669,8 @@
      "model_total": 160.1,
      "model_margin": 9.0,
      "odds_open": 1.57,
-     "result": null
+     "result": "Tutmadı",
+     "final": "CONN 68 – 90 ILL"
     },
     {
      "kind": "total",
@@ -22553,7 +22684,8 @@
      "model_total": 160.1,
      "model_margin": 9.0,
      "odds_open": 1.63,
-     "result": null
+     "result": "Tuttu",
+     "final": "CONN 68 – 90 ILL"
     },
     {
      "kind": "total",
@@ -22567,7 +22699,8 @@
      "model_total": 160.1,
      "model_margin": 9.0,
      "odds_open": 1.58,
-     "result": null
+     "result": "Tutmadı",
+     "final": "CONN 68 – 90 ILL"
     },
     {
      "kind": "total",
@@ -22581,7 +22714,8 @@
      "model_total": 160.1,
      "model_margin": 9.0,
      "odds_open": 1.63,
-     "result": null
+     "result": "Tuttu",
+     "final": "CONN 68 – 90 ILL"
     },
     {
      "kind": "total",
@@ -22595,7 +22729,8 @@
      "model_total": 160.1,
      "model_margin": 9.0,
      "odds_open": 1.57,
-     "result": null
+     "result": "Tutmadı",
+     "final": "CONN 68 – 90 ILL"
     },
     {
      "kind": "total",
@@ -22609,7 +22744,8 @@
      "model_total": 160.1,
      "model_margin": 9.0,
      "odds_open": 1.63,
-     "result": null
+     "result": "Tuttu",
+     "final": "CONN 68 – 90 ILL"
     },
     {
      "kind": "total",
@@ -22623,7 +22759,8 @@
      "model_total": 160.1,
      "model_margin": 9.0,
      "odds_open": 1.6,
-     "result": null
+     "result": "Tutmadı",
+     "final": "CONN 68 – 90 ILL"
     },
     {
      "kind": "total",
@@ -22637,7 +22774,8 @@
      "model_total": 160.1,
      "model_margin": 9.0,
      "odds_open": 1.6,
-     "result": null
+     "result": "Tuttu",
+     "final": "CONN 68 – 90 ILL"
     },
     {
      "kind": "total",
@@ -22651,7 +22789,8 @@
      "model_total": 160.1,
      "model_margin": 9.0,
      "odds_open": 1.6,
-     "result": null
+     "result": "Tutmadı",
+     "final": "CONN 68 – 90 ILL"
     },
     {
      "kind": "total",
@@ -22665,7 +22804,8 @@
      "model_total": 160.1,
      "model_margin": 9.0,
      "odds_open": 1.6,
-     "result": null
+     "result": "Tuttu",
+     "final": "CONN 68 – 90 ILL"
     },
     {
      "kind": "spread",
@@ -22679,7 +22819,8 @@
      "model_total": 160.1,
      "model_margin": 9.0,
      "odds_open": 1.62,
-     "result": null
+     "result": "Tuttu",
+     "final": "CONN 68 – 90 ILL"
     },
     {
      "kind": "spread",
@@ -22693,7 +22834,8 @@
      "model_total": 160.1,
      "model_margin": 9.0,
      "odds_open": 1.58,
-     "result": null
+     "result": "Tutmadı",
+     "final": "CONN 68 – 90 ILL"
     },
     {
      "kind": "spread",
@@ -22707,7 +22849,8 @@
      "model_total": 160.1,
      "model_margin": 9.0,
      "odds_open": 1.55,
-     "result": null
+     "result": "Tuttu",
+     "final": "CONN 68 – 90 ILL"
     },
     {
      "kind": "spread",
@@ -22721,7 +22864,8 @@
      "model_total": 160.1,
      "model_margin": 9.0,
      "odds_open": 1.65,
-     "result": null
+     "result": "Tutmadı",
+     "final": "CONN 68 – 90 ILL"
     }
    ],
    "game_bets": [],
@@ -23936,17 +24080,17 @@
     "abbr": "DUKE",
     "name": "Duke Blue Devils",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/150.png",
-    "score": "0"
+    "score": "78"
    },
    "away": {
     "id": "108",
     "abbr": "HARV",
     "name": "Harvard Crimson",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/108.png",
-    "score": "0"
+    "score": "46"
    },
-   "state": "pre",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "season_type": 2,
    "league": "NCAAB",
    "picks": [
@@ -23984,9 +24128,9 @@
      "vs": null,
      "opp": "DUKE",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 2.0,
+     "actual_min": 24,
+     "result": "Tuttu"
     },
     {
      "player_id": "5287474",
@@ -24024,9 +24168,9 @@
      "vs": null,
      "opp": "HARV",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 3.0,
+     "actual_min": 25,
+     "result": "Tuttu"
     },
     {
      "player_id": "5241725",
@@ -24064,9 +24208,9 @@
      "vs": null,
      "opp": "DUKE",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 3.0,
+     "actual_min": 24,
+     "result": "Tuttu"
     },
     {
      "player_id": "4873209",
@@ -24104,9 +24248,9 @@
      "vs": null,
      "opp": "HARV",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 3.0,
+     "actual_min": 23,
+     "result": "Tuttu"
     },
     {
      "player_id": "5041937",
@@ -24142,9 +24286,9 @@
      "vs": null,
      "opp": "HARV",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 5.0,
+     "actual_min": 21,
+     "result": "Tuttu"
     },
     {
      "player_id": "4873209",
@@ -24182,9 +24326,9 @@
      "vs": null,
      "opp": "HARV",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 6.0,
+     "actual_min": 23,
+     "result": "Tuttu"
     },
     {
      "player_id": "5175954",
@@ -24222,9 +24366,9 @@
      "vs": null,
      "opp": "DUKE",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 8.0,
+     "actual_min": 33,
+     "result": "Tutmadı"
     },
     {
      "player_id": "5103630",
@@ -24262,9 +24406,9 @@
      "vs": null,
      "opp": "HARV",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 5.0,
+     "actual_min": 25,
+     "result": "Tuttu"
     }
    ],
    "all": [],
@@ -24281,7 +24425,8 @@
      "model_total": 145.0,
      "model_margin": 6.5,
      "odds_open": 1.61,
-     "result": null
+     "result": "Tutmadı",
+     "final": "HARV 46 – 78 DUKE"
     },
     {
      "kind": "total",
@@ -24295,7 +24440,8 @@
      "model_total": 145.0,
      "model_margin": 6.5,
      "odds_open": 1.59,
-     "result": null
+     "result": "Tuttu",
+     "final": "HARV 46 – 78 DUKE"
     },
     {
      "kind": "total",
@@ -24309,7 +24455,8 @@
      "model_total": 145.0,
      "model_margin": 6.5,
      "odds_open": 1.58,
-     "result": null
+     "result": "Tutmadı",
+     "final": "HARV 46 – 78 DUKE"
     },
     {
      "kind": "total",
@@ -24323,7 +24470,8 @@
      "model_total": 145.0,
      "model_margin": 6.5,
      "odds_open": 1.62,
-     "result": null
+     "result": "Tuttu",
+     "final": "HARV 46 – 78 DUKE"
     },
     {
      "kind": "spread",
@@ -24337,7 +24485,8 @@
      "model_total": 145.0,
      "model_margin": 6.5,
      "odds_open": 1.64,
-     "result": null
+     "result": "Tutmadı",
+     "final": "HARV 46 – 78 DUKE"
     },
     {
      "kind": "spread",
@@ -24351,7 +24500,8 @@
      "model_total": 145.0,
      "model_margin": 6.5,
      "odds_open": 1.56,
-     "result": null
+     "result": "Tuttu",
+     "final": "HARV 46 – 78 DUKE"
     },
     {
      "kind": "spread",
@@ -24365,7 +24515,8 @@
      "model_total": 145.0,
      "model_margin": 6.5,
      "odds_open": 1.55,
-     "result": null
+     "result": "Tuttu",
+     "final": "HARV 46 – 78 DUKE"
     },
     {
      "kind": "spread",
@@ -24379,7 +24530,8 @@
      "model_total": 145.0,
      "model_margin": 6.5,
      "odds_open": 1.65,
-     "result": null
+     "result": "Tutmadı",
+     "final": "HARV 46 – 78 DUKE"
     }
    ],
    "game_bets": [],
@@ -25213,17 +25365,17 @@
     "abbr": "SIE",
     "name": "Siena Saints",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2561.png",
-    "score": "0"
+    "score": "78"
    },
    "away": {
     "id": "2771",
     "abbr": "MRMK",
     "name": "Merrimack Warriors",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2771.png",
-    "score": "0"
+    "score": "75"
    },
-   "state": "pre",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "season_type": 2,
    "league": "NCAAB",
    "picks": [
@@ -25259,9 +25411,9 @@
      "vs": null,
      "opp": "SIE",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 2.0,
+     "actual_min": 32,
+     "result": "Tuttu"
     },
     {
      "player_id": "4685660",
@@ -25295,9 +25447,9 @@
      "vs": null,
      "opp": "MRMK",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 3.0,
+     "actual_min": 20,
+     "result": "Tuttu"
     },
     {
      "player_id": "5106208",
@@ -25331,9 +25483,9 @@
      "vs": null,
      "opp": "SIE",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 1.0,
+     "actual_min": 36,
+     "result": "Tuttu"
     },
     {
      "player_id": "5455035",
@@ -25367,9 +25519,9 @@
      "vs": null,
      "opp": "SIE",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 3.0,
+     "actual_min": 32,
+     "result": "Tuttu"
     },
     {
      "player_id": "5455086",
@@ -25403,9 +25555,9 @@
      "vs": null,
      "opp": "MRMK",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 2.0,
+     "actual_min": 36,
+     "result": "Tuttu"
     },
     {
      "player_id": "5455089",
@@ -25439,9 +25591,9 @@
      "vs": null,
      "opp": "MRMK",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 2.0,
+     "actual_min": 37,
+     "result": "Tuttu"
     },
     {
      "player_id": "5242629",
@@ -25480,9 +25632,9 @@
      ],
      "opp": "SIE",
      "confidence": "Orta Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 0,
+     "actual_min": 0,
+     "result": "İade"
     },
     {
      "player_id": "5242629",
@@ -25521,9 +25673,9 @@
      ],
      "opp": "SIE",
      "confidence": "Orta Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 0,
+     "actual_min": 0,
+     "result": "İade"
     }
    ],
    "all": [],
@@ -25540,7 +25692,8 @@
      "model_total": 150.9,
      "model_margin": 1.1,
      "odds_open": 1.59,
-     "result": null
+     "result": "Tuttu",
+     "final": "MRMK 75 – 78 SIE"
     },
     {
      "kind": "total",
@@ -25554,7 +25707,8 @@
      "model_total": 150.9,
      "model_margin": 1.1,
      "odds_open": 1.61,
-     "result": null
+     "result": "Tutmadı",
+     "final": "MRMK 75 – 78 SIE"
     },
     {
      "kind": "total",
@@ -25568,7 +25722,8 @@
      "model_total": 150.9,
      "model_margin": 1.1,
      "odds_open": 1.61,
-     "result": null
+     "result": "Tuttu",
+     "final": "MRMK 75 – 78 SIE"
     },
     {
      "kind": "total",
@@ -25582,7 +25737,8 @@
      "model_total": 150.9,
      "model_margin": 1.1,
      "odds_open": 1.59,
-     "result": null
+     "result": "Tutmadı",
+     "final": "MRMK 75 – 78 SIE"
     },
     {
      "kind": "total",
@@ -25596,7 +25752,8 @@
      "model_total": 150.9,
      "model_margin": 1.1,
      "odds_open": 1.61,
-     "result": null
+     "result": "Tuttu",
+     "final": "MRMK 75 – 78 SIE"
     },
     {
      "kind": "total",
@@ -25610,7 +25767,8 @@
      "model_total": 150.9,
      "model_margin": 1.1,
      "odds_open": 1.59,
-     "result": null
+     "result": "Tutmadı",
+     "final": "MRMK 75 – 78 SIE"
     },
     {
      "kind": "spread",
@@ -25624,7 +25782,8 @@
      "model_total": 150.9,
      "model_margin": 1.1,
      "odds_open": 1.6,
-     "result": null
+     "result": "Tutmadı",
+     "final": "MRMK 75 – 78 SIE"
     },
     {
      "kind": "spread",
@@ -25638,7 +25797,8 @@
      "model_total": 150.9,
      "model_margin": 1.1,
      "odds_open": 1.6,
-     "result": null
+     "result": "Tuttu",
+     "final": "MRMK 75 – 78 SIE"
     }
    ],
    "game_bets": [],
@@ -26579,17 +26739,17 @@
     "abbr": "MRST",
     "name": "Marist Red Foxes",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2368.png",
-    "score": "0"
+    "score": "54"
    },
    "away": {
     "id": "2529",
     "abbr": "SHU",
     "name": "Sacred Heart Pioneers",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2529.png",
-    "score": "0"
+    "score": "63"
    },
-   "state": "pre",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "season_type": 2,
    "league": "NCAAB",
    "picks": [
@@ -26623,9 +26783,9 @@
      "vs": null,
      "opp": "MRST",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 3.0,
+     "actual_min": 24,
+     "result": "Tuttu"
     },
     {
      "player_id": "5314854",
@@ -26664,9 +26824,9 @@
      ],
      "opp": "SHU",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 1.0,
+     "actual_min": 27,
+     "result": "Tuttu"
     },
     {
      "player_id": "5242906",
@@ -26705,9 +26865,9 @@
      ],
      "opp": "MRST",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 0.0,
+     "actual_min": 21,
+     "result": "Tutmadı"
     },
     {
      "player_id": "5241496",
@@ -26739,9 +26899,9 @@
      "vs": null,
      "opp": "MRST",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 2.0,
+     "actual_min": 24,
+     "result": "Tuttu"
     },
     {
      "player_id": "5312135",
@@ -26771,9 +26931,9 @@
      "vs": null,
      "opp": "MRST",
      "confidence": "Orta Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 1.0,
+     "actual_min": 20,
+     "result": "Tutmadı"
     },
     {
      "player_id": "5455029",
@@ -26806,9 +26966,9 @@
      "vs": null,
      "opp": "SHU",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 2.0,
+     "actual_min": 22,
+     "result": "Tuttu"
     },
     {
      "player_id": "5239673",
@@ -26844,9 +27004,9 @@
      "vs": null,
      "opp": "MRST",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 5.0,
+     "actual_min": 32,
+     "result": "Tuttu"
     },
     {
      "player_id": "4897700",
@@ -26879,9 +27039,9 @@
      "vs": null,
      "opp": "MRST",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 0.0,
+     "actual_min": 30,
+     "result": "Tutmadı"
     }
    ],
    "all": [],
@@ -26898,7 +27058,8 @@
      "model_total": 150.1,
      "model_margin": 3.2,
      "odds_open": 1.6,
-     "result": null
+     "result": "Tutmadı",
+     "final": "SHU 63 – 54 MRST"
     },
     {
      "kind": "total",
@@ -26912,7 +27073,8 @@
      "model_total": 150.1,
      "model_margin": 3.2,
      "odds_open": 1.6,
-     "result": null
+     "result": "Tuttu",
+     "final": "SHU 63 – 54 MRST"
     },
     {
      "kind": "total",
@@ -26926,7 +27088,8 @@
      "model_total": 150.1,
      "model_margin": 3.2,
      "odds_open": 1.62,
-     "result": null
+     "result": "Tutmadı",
+     "final": "SHU 63 – 54 MRST"
     },
     {
      "kind": "total",
@@ -26940,7 +27103,8 @@
      "model_total": 150.1,
      "model_margin": 3.2,
      "odds_open": 1.58,
-     "result": null
+     "result": "Tuttu",
+     "final": "SHU 63 – 54 MRST"
     },
     {
      "kind": "spread",
@@ -26954,7 +27118,8 @@
      "model_total": 150.1,
      "model_margin": 3.2,
      "odds_open": 1.6,
-     "result": null
+     "result": "Tutmadı",
+     "final": "SHU 63 – 54 MRST"
     },
     {
      "kind": "spread",
@@ -26968,7 +27133,8 @@
      "model_total": 150.1,
      "model_margin": 3.2,
      "odds_open": 1.6,
-     "result": null
+     "result": "Tuttu",
+     "final": "SHU 63 – 54 MRST"
     },
     {
      "kind": "spread",
@@ -26982,7 +27148,8 @@
      "model_total": 150.1,
      "model_margin": 3.2,
      "odds_open": 1.6,
-     "result": null
+     "result": "Tutmadı",
+     "final": "SHU 63 – 54 MRST"
     },
     {
      "kind": "spread",
@@ -26996,7 +27163,8 @@
      "model_total": 150.1,
      "model_margin": 3.2,
      "odds_open": 1.6,
-     "result": null
+     "result": "Tuttu",
+     "final": "SHU 63 – 54 MRST"
     }
    ],
    "game_bets": [],
@@ -28017,17 +28185,17 @@
     "abbr": "FAIR",
     "name": "Fairfield Stags",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2217.png",
-    "score": "0"
+    "score": "81"
    },
    "away": {
     "id": "2363",
     "abbr": "MAN",
     "name": "Manhattan Jaspers",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2363.png",
-    "score": "0"
+    "score": "70"
    },
-   "state": "pre",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "season_type": 2,
    "league": "NCAAB",
    "picks": [
@@ -28064,9 +28232,9 @@
      "vs": null,
      "opp": "FAIR",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 2.0,
+     "actual_min": 24,
+     "result": "Tuttu"
     },
     {
      "player_id": "5465511",
@@ -28101,9 +28269,9 @@
      "vs": null,
      "opp": "FAIR",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 1.0,
+     "actual_min": 24,
+     "result": "Tutmadı"
     },
     {
      "player_id": "5311733",
@@ -28142,9 +28310,9 @@
      ],
      "opp": "MAN",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 1.0,
+     "actual_min": 22,
+     "result": "Tuttu"
     },
     {
      "player_id": "4433038",
@@ -28180,9 +28348,9 @@
      "vs": null,
      "opp": "FAIR",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 5.0,
+     "actual_min": 23,
+     "result": "Tutmadı"
     },
     {
      "player_id": "5311732",
@@ -28221,9 +28389,9 @@
      ],
      "opp": "MAN",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 2.0,
+     "actual_min": 27,
+     "result": "Tuttu"
     },
     {
      "player_id": "5106680",
@@ -28262,9 +28430,9 @@
      ],
      "opp": "FAIR",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 0.0,
+     "actual_min": 36,
+     "result": "Tutmadı"
     },
     {
      "player_id": "5314282",
@@ -28300,9 +28468,9 @@
      "vs": null,
      "opp": "FAIR",
      "confidence": "Orta Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 22.0,
+     "actual_min": 30,
+     "result": "Tuttu"
     },
     {
      "player_id": "5241633",
@@ -28338,9 +28506,9 @@
      "vs": null,
      "opp": "FAIR",
      "confidence": "Orta Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 11.0,
+     "actual_min": 27,
+     "result": "Tuttu"
     }
    ],
    "all": [],
@@ -28357,7 +28525,8 @@
      "model_total": 145.5,
      "model_margin": 8.4,
      "odds_open": 1.58,
-     "result": null
+     "result": "Tuttu",
+     "final": "MAN 70 – 81 FAIR"
     },
     {
      "kind": "total",
@@ -28371,7 +28540,8 @@
      "model_total": 145.5,
      "model_margin": 8.4,
      "odds_open": 1.62,
-     "result": null
+     "result": "Tutmadı",
+     "final": "MAN 70 – 81 FAIR"
     },
     {
      "kind": "total",
@@ -28385,7 +28555,8 @@
      "model_total": 145.5,
      "model_margin": 8.4,
      "odds_open": 1.58,
-     "result": null
+     "result": "Tuttu",
+     "final": "MAN 70 – 81 FAIR"
     },
     {
      "kind": "total",
@@ -28399,7 +28570,8 @@
      "model_total": 145.5,
      "model_margin": 8.4,
      "odds_open": 1.62,
-     "result": null
+     "result": "Tutmadı",
+     "final": "MAN 70 – 81 FAIR"
     },
     {
      "kind": "total",
@@ -28413,7 +28585,8 @@
      "model_total": 145.5,
      "model_margin": 8.4,
      "odds_open": 1.58,
-     "result": null
+     "result": "Tuttu",
+     "final": "MAN 70 – 81 FAIR"
     },
     {
      "kind": "total",
@@ -28427,7 +28600,8 @@
      "model_total": 145.5,
      "model_margin": 8.4,
      "odds_open": 1.62,
-     "result": null
+     "result": "Tutmadı",
+     "final": "MAN 70 – 81 FAIR"
     },
     {
      "kind": "total",
@@ -28441,7 +28615,8 @@
      "model_total": 145.5,
      "model_margin": 8.4,
      "odds_open": 1.6,
-     "result": null
+     "result": "Tuttu",
+     "final": "MAN 70 – 81 FAIR"
     },
     {
      "kind": "total",
@@ -28455,7 +28630,8 @@
      "model_total": 145.5,
      "model_margin": 8.4,
      "odds_open": 1.6,
-     "result": null
+     "result": "Tutmadı",
+     "final": "MAN 70 – 81 FAIR"
     },
     {
      "kind": "total",
@@ -28469,7 +28645,8 @@
      "model_total": 145.5,
      "model_margin": 8.4,
      "odds_open": 1.61,
-     "result": null
+     "result": "Tuttu",
+     "final": "MAN 70 – 81 FAIR"
     },
     {
      "kind": "total",
@@ -28483,7 +28660,8 @@
      "model_total": 145.5,
      "model_margin": 8.4,
      "odds_open": 1.59,
-     "result": null
+     "result": "Tutmadı",
+     "final": "MAN 70 – 81 FAIR"
     },
     {
      "kind": "spread",
@@ -28497,7 +28675,8 @@
      "model_total": 145.5,
      "model_margin": 8.4,
      "odds_open": 1.62,
-     "result": null
+     "result": "Tuttu",
+     "final": "MAN 70 – 81 FAIR"
     },
     {
      "kind": "spread",
@@ -28511,7 +28690,8 @@
      "model_total": 145.5,
      "model_margin": 8.4,
      "odds_open": 1.58,
-     "result": null
+     "result": "Tutmadı",
+     "final": "MAN 70 – 81 FAIR"
     },
     {
      "kind": "spread",
@@ -28525,7 +28705,8 @@
      "model_total": 145.5,
      "model_margin": 8.4,
      "odds_open": 1.57,
-     "result": null
+     "result": "Tuttu",
+     "final": "MAN 70 – 81 FAIR"
     },
     {
      "kind": "spread",
@@ -28539,7 +28720,8 @@
      "model_total": 145.5,
      "model_margin": 8.4,
      "odds_open": 1.63,
-     "result": null
+     "result": "Tutmadı",
+     "final": "MAN 70 – 81 FAIR"
     }
    ],
    "game_bets": [],
@@ -29453,17 +29635,17 @@
     "abbr": "IONA",
     "name": "Iona Gaels",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/314.png",
-    "score": "0"
+    "score": "86"
    },
    "away": {
     "id": "2514",
     "abbr": "QUIN",
     "name": "Quinnipiac Bobcats",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2514.png",
-    "score": "0"
+    "score": "82"
    },
-   "state": "pre",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "season_type": 2,
    "league": "NCAAB",
    "picks": [
@@ -29501,9 +29683,9 @@
      "vs": null,
      "opp": "QUIN",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 1.0,
+     "actual_min": 40,
+     "result": "Tuttu"
     },
     {
      "player_id": "5109787",
@@ -29542,9 +29724,9 @@
      ],
      "opp": "QUIN",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 0,
+     "actual_min": 0,
+     "result": "İade"
     },
     {
      "player_id": "5455068",
@@ -29578,9 +29760,9 @@
      "vs": null,
      "opp": "IONA",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 7.0,
+     "actual_min": 44,
+     "result": "Tuttu"
     },
     {
      "player_id": "5239624",
@@ -29616,9 +29798,9 @@
      "vs": null,
      "opp": "QUIN",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 4.0,
+     "actual_min": 46,
+     "result": "Tuttu"
     },
     {
      "player_id": "5311863",
@@ -29654,9 +29836,9 @@
      "vs": null,
      "opp": "IONA",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 1.0,
+     "actual_min": 12,
+     "result": "Tutmadı"
     },
     {
      "player_id": "5311751",
@@ -29691,9 +29873,9 @@
      "vs": null,
      "opp": "QUIN",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 3.0,
+     "actual_min": 39,
+     "result": "Tutmadı"
     },
     {
      "player_id": "5455068",
@@ -29727,9 +29909,9 @@
      "vs": null,
      "opp": "IONA",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 16.0,
+     "actual_min": 44,
+     "result": "Tutmadı"
     },
     {
      "player_id": "5239648",
@@ -29768,9 +29950,9 @@
      ],
      "opp": "IONA",
      "confidence": "Orta Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 15.0,
+     "actual_min": 30,
+     "result": "Tuttu"
     }
    ],
    "all": [],
@@ -29787,7 +29969,8 @@
      "model_total": 140.7,
      "model_margin": 0.0,
      "odds_open": 1.64,
-     "result": null
+     "result": "Tuttu",
+     "final": "QUIN 82 – 86 IONA"
     },
     {
      "kind": "total",
@@ -29801,7 +29984,8 @@
      "model_total": 140.7,
      "model_margin": 0.0,
      "odds_open": 1.56,
-     "result": null
+     "result": "Tutmadı",
+     "final": "QUIN 82 – 86 IONA"
     },
     {
      "kind": "total",
@@ -29815,7 +29999,8 @@
      "model_total": 140.7,
      "model_margin": 0.0,
      "odds_open": 1.6,
-     "result": null
+     "result": "Tuttu",
+     "final": "QUIN 82 – 86 IONA"
     },
     {
      "kind": "total",
@@ -29829,7 +30014,8 @@
      "model_total": 140.7,
      "model_margin": 0.0,
      "odds_open": 1.6,
-     "result": null
+     "result": "Tutmadı",
+     "final": "QUIN 82 – 86 IONA"
     },
     {
      "kind": "spread",
@@ -29843,7 +30029,8 @@
      "model_total": 140.7,
      "model_margin": 0.0,
      "odds_open": 1.6,
-     "result": null
+     "result": "Tuttu",
+     "final": "QUIN 82 – 86 IONA"
     },
     {
      "kind": "spread",
@@ -29857,7 +30044,8 @@
      "model_total": 140.7,
      "model_margin": 0.0,
      "odds_open": 1.6,
-     "result": null
+     "result": "Tutmadı",
+     "final": "QUIN 82 – 86 IONA"
     },
     {
      "kind": "spread",
@@ -29871,7 +30059,8 @@
      "model_total": 140.7,
      "model_margin": 0.0,
      "odds_open": 1.65,
-     "result": null
+     "result": "Tutmadı",
+     "final": "QUIN 82 – 86 IONA"
     },
     {
      "kind": "spread",
@@ -29885,7 +30074,8 @@
      "model_total": 140.7,
      "model_margin": 0.0,
      "odds_open": 1.55,
-     "result": null
+     "result": "Tuttu",
+     "final": "QUIN 82 – 86 IONA"
     }
    ],
    "game_bets": [],
@@ -30835,17 +31025,17 @@
     "abbr": "HPU",
     "name": "High Point Panthers",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2272.png",
-    "score": "0"
+    "score": "79"
    },
    "away": {
     "id": "2681",
     "abbr": "WAG",
     "name": "Wagner Seahawks",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2681.png",
-    "score": "0"
+    "score": "46"
    },
-   "state": "pre",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "season_type": 2,
    "league": "NCAAB",
    "picks": [
@@ -30885,9 +31075,9 @@
      "vs": null,
      "opp": "WAG",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 0.0,
+     "actual_min": 19,
+     "result": "Tutmadı"
     },
     {
      "player_id": "5243021",
@@ -30923,9 +31113,9 @@
      "vs": null,
      "opp": "HPU",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 4.0,
+     "actual_min": 25,
+     "result": "Tuttu"
     },
     {
      "player_id": "5108720",
@@ -30961,9 +31151,9 @@
      "vs": null,
      "opp": "HPU",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 2.0,
+     "actual_min": 26,
+     "result": "Tutmadı"
     },
     {
      "player_id": "4432182",
@@ -30999,9 +31189,9 @@
      "vs": null,
      "opp": "WAG",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 5.0,
+     "actual_min": 20,
+     "result": "Tutmadı"
     },
     {
      "player_id": "5174619",
@@ -31039,9 +31229,9 @@
      "vs": null,
      "opp": "HPU",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 0.0,
+     "actual_min": 30,
+     "result": "Tutmadı"
     },
     {
      "player_id": "5174619",
@@ -31079,9 +31269,9 @@
      "vs": null,
      "opp": "HPU",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 0.0,
+     "actual_min": 30,
+     "result": "Tutmadı"
     },
     {
      "player_id": "5174288",
@@ -31119,9 +31309,9 @@
      "vs": null,
      "opp": "WAG",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 1.0,
+     "actual_min": 20,
+     "result": "Tutmadı"
     },
     {
      "player_id": "4683782",
@@ -31157,9 +31347,9 @@
      "vs": null,
      "opp": "WAG",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 14.0,
+     "actual_min": 16,
+     "result": "Tuttu"
     }
    ],
    "all": [],
@@ -31176,7 +31366,8 @@
      "model_total": 144.5,
      "model_margin": 5.3,
      "odds_open": 1.6,
-     "result": null
+     "result": "Tutmadı",
+     "final": "WAG 46 – 79 HPU"
     },
     {
      "kind": "total",
@@ -31190,7 +31381,8 @@
      "model_total": 144.5,
      "model_margin": 5.3,
      "odds_open": 1.6,
-     "result": null
+     "result": "Tuttu",
+     "final": "WAG 46 – 79 HPU"
     },
     {
      "kind": "spread",
@@ -31204,7 +31396,8 @@
      "model_total": 144.5,
      "model_margin": 5.3,
      "odds_open": 1.61,
-     "result": null
+     "result": "Tuttu",
+     "final": "WAG 46 – 79 HPU"
     },
     {
      "kind": "spread",
@@ -31218,7 +31411,8 @@
      "model_total": 144.5,
      "model_margin": 5.3,
      "odds_open": 1.59,
-     "result": null
+     "result": "Tutmadı",
+     "final": "WAG 46 – 79 HPU"
     },
     {
      "kind": "spread",
@@ -31232,7 +31426,8 @@
      "model_total": 144.5,
      "model_margin": 5.3,
      "odds_open": 1.55,
-     "result": null
+     "result": "Tuttu",
+     "final": "WAG 46 – 79 HPU"
     },
     {
      "kind": "spread",
@@ -31246,7 +31441,8 @@
      "model_total": 144.5,
      "model_margin": 5.3,
      "odds_open": 1.65,
-     "result": null
+     "result": "Tutmadı",
+     "final": "WAG 46 – 79 HPU"
     }
    ],
    "game_bets": [],
@@ -32076,17 +32272,17 @@
     "abbr": "CAN",
     "name": "Canisius Golden Griffins",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2099.png",
-    "score": "0"
+    "score": "59"
    },
    "away": {
     "id": "2520",
     "abbr": "RID",
     "name": "Rider Broncs",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2520.png",
-    "score": "0"
+    "score": "70"
    },
-   "state": "pre",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "season_type": 2,
    "league": "NCAAB",
    "picks": [
@@ -32124,9 +32320,9 @@
      "vs": null,
      "opp": "RID",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 3.0,
+     "actual_min": 33,
+     "result": "Tuttu"
     },
     {
      "player_id": "5254207",
@@ -32162,9 +32358,9 @@
      "vs": null,
      "opp": "RID",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 2.0,
+     "actual_min": 39,
+     "result": "Tuttu"
     },
     {
      "player_id": "5106463",
@@ -32200,9 +32396,9 @@
      "vs": null,
      "opp": "CAN",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 9.0,
+     "actual_min": 34,
+     "result": "Tuttu"
     },
     {
      "player_id": "5144371",
@@ -32238,9 +32434,9 @@
      "vs": null,
      "opp": "CAN",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 1.0,
+     "actual_min": 34,
+     "result": "Tutmadı"
     },
     {
      "player_id": "5254207",
@@ -32276,9 +32472,9 @@
      "vs": null,
      "opp": "RID",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 5.0,
+     "actual_min": 39,
+     "result": "Tuttu"
     },
     {
      "player_id": "5177253",
@@ -32313,9 +32509,9 @@
      "vs": null,
      "opp": "RID",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 6.0,
+     "actual_min": 28,
+     "result": "Tuttu"
     },
     {
      "player_id": "5243252",
@@ -32351,9 +32547,9 @@
      "vs": null,
      "opp": "RID",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 11.0,
+     "actual_min": 37,
+     "result": "Tuttu"
     },
     {
      "player_id": "5243252",
@@ -32389,9 +32585,9 @@
      "vs": null,
      "opp": "RID",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 0.0,
+     "actual_min": 37,
+     "result": "Tutmadı"
     }
    ],
    "all": [],
@@ -32408,7 +32604,8 @@
      "model_total": 144.2,
      "model_margin": 6.8,
      "odds_open": 1.6,
-     "result": null
+     "result": "Tutmadı",
+     "final": "RID 70 – 59 CAN"
     },
     {
      "kind": "total",
@@ -32422,7 +32619,8 @@
      "model_total": 144.2,
      "model_margin": 6.8,
      "odds_open": 1.6,
-     "result": null
+     "result": "Tuttu",
+     "final": "RID 70 – 59 CAN"
     },
     {
      "kind": "total",
@@ -32436,7 +32634,8 @@
      "model_total": 144.2,
      "model_margin": 6.8,
      "odds_open": 1.6,
-     "result": null
+     "result": "Tutmadı",
+     "final": "RID 70 – 59 CAN"
     },
     {
      "kind": "total",
@@ -32450,7 +32649,8 @@
      "model_total": 144.2,
      "model_margin": 6.8,
      "odds_open": 1.6,
-     "result": null
+     "result": "Tuttu",
+     "final": "RID 70 – 59 CAN"
     },
     {
      "kind": "spread",
@@ -32464,7 +32664,8 @@
      "model_total": 144.2,
      "model_margin": 6.8,
      "odds_open": 1.66,
-     "result": null
+     "result": "Tutmadı",
+     "final": "RID 70 – 59 CAN"
     },
     {
      "kind": "spread",
@@ -32478,7 +32679,8 @@
      "model_total": 144.2,
      "model_margin": 6.8,
      "odds_open": 1.55,
-     "result": null
+     "result": "Tuttu",
+     "final": "RID 70 – 59 CAN"
     },
     {
      "kind": "spread",
@@ -32492,7 +32694,8 @@
      "model_total": 144.2,
      "model_margin": 6.8,
      "odds_open": 1.55,
-     "result": null
+     "result": "Tutmadı",
+     "final": "RID 70 – 59 CAN"
     },
     {
      "kind": "spread",
@@ -32506,7 +32709,8 @@
      "model_total": 144.2,
      "model_margin": 6.8,
      "odds_open": 1.66,
-     "result": null
+     "result": "Tuttu",
+     "final": "RID 70 – 59 CAN"
     }
    ],
    "game_bets": [],
@@ -33253,17 +33457,17 @@
     "abbr": "FDU",
     "name": "Fairleigh Dickinson Knights",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/161.png",
-    "score": "0"
+    "score": "78"
    },
    "away": {
     "id": "322",
     "abbr": "LAF",
     "name": "Lafayette Leopards",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/322.png",
-    "score": "0"
+    "score": "74"
    },
-   "state": "pre",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "season_type": 2,
    "league": "NCAAB",
    "picks": [
@@ -33301,9 +33505,9 @@
      "vs": null,
      "opp": "LAF",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 2.0,
+     "actual_min": 35,
+     "result": "Tuttu"
     },
     {
      "player_id": "5459537",
@@ -33339,9 +33543,9 @@
      "vs": null,
      "opp": "FDU",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 3.0,
+     "actual_min": 30,
+     "result": "Tuttu"
     },
     {
      "player_id": "5459541",
@@ -33377,9 +33581,9 @@
      "vs": null,
      "opp": "FDU",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 3.0,
+     "actual_min": 33,
+     "result": "Tuttu"
     },
     {
      "player_id": "5459541",
@@ -33415,9 +33619,9 @@
      "vs": null,
      "opp": "FDU",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 6.0,
+     "actual_min": 33,
+     "result": "Tuttu"
     },
     {
      "player_id": "5459540",
@@ -33453,9 +33657,9 @@
      "vs": null,
      "opp": "FDU",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 8.0,
+     "actual_min": 27,
+     "result": "Tuttu"
     },
     {
      "player_id": "5314170",
@@ -33491,9 +33695,9 @@
      "vs": null,
      "opp": "LAF",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 1.0,
+     "actual_min": 22,
+     "result": "Tuttu"
     },
     {
      "player_id": "5312889",
@@ -33529,9 +33733,9 @@
      "vs": null,
      "opp": "LAF",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 10.0,
+     "actual_min": 36,
+     "result": "Tuttu"
     },
     {
      "player_id": "5312889",
@@ -33567,9 +33771,9 @@
      "vs": null,
      "opp": "LAF",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 1.0,
+     "actual_min": 36,
+     "result": "Tuttu"
     }
    ],
    "all": [],
@@ -33586,7 +33790,8 @@
      "model_total": 145.9,
      "model_margin": 5.1,
      "odds_open": 1.6,
-     "result": null
+     "result": "Tuttu",
+     "final": "LAF 74 – 78 FDU"
     },
     {
      "kind": "total",
@@ -33600,7 +33805,8 @@
      "model_total": 145.9,
      "model_margin": 5.1,
      "odds_open": 1.6,
-     "result": null
+     "result": "Tutmadı",
+     "final": "LAF 74 – 78 FDU"
     },
     {
      "kind": "total",
@@ -33614,7 +33820,8 @@
      "model_total": 145.9,
      "model_margin": 5.1,
      "odds_open": 1.58,
-     "result": null
+     "result": "Tuttu",
+     "final": "LAF 74 – 78 FDU"
     },
     {
      "kind": "total",
@@ -33628,7 +33835,8 @@
      "model_total": 145.9,
      "model_margin": 5.1,
      "odds_open": 1.63,
-     "result": null
+     "result": "Tutmadı",
+     "final": "LAF 74 – 78 FDU"
     },
     {
      "kind": "spread",
@@ -33642,7 +33850,8 @@
      "model_total": 145.9,
      "model_margin": 5.1,
      "odds_open": 1.56,
-     "result": null
+     "result": "Tuttu",
+     "final": "LAF 74 – 78 FDU"
     },
     {
      "kind": "spread",
@@ -33656,7 +33865,8 @@
      "model_total": 145.9,
      "model_margin": 5.1,
      "odds_open": 1.65,
-     "result": null
+     "result": "Tutmadı",
+     "final": "LAF 74 – 78 FDU"
     }
    ],
    "game_bets": [],
@@ -34403,17 +34613,17 @@
     "abbr": "HALL",
     "name": "Seton Hall Pirates",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2550.png",
-    "score": "0"
+    "score": "72"
    },
    "away": {
     "id": "2306",
     "abbr": "KSU",
     "name": "Kansas State Wildcats",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2306.png",
-    "score": "0"
+    "score": "57"
    },
-   "state": "pre",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "season_type": 2,
    "league": "NCAAB",
    "picks": [
@@ -34451,9 +34661,9 @@
      "vs": null,
      "opp": "HALL",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 2.0,
+     "actual_min": 29,
+     "result": "Tuttu"
     },
     {
      "player_id": "4683785",
@@ -34489,9 +34699,9 @@
      "vs": null,
      "opp": "KSU",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 0,
+     "actual_min": 0,
+     "result": "İade"
     },
     {
      "player_id": "5093403",
@@ -34530,9 +34740,9 @@
      ],
      "opp": "HALL",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 0,
+     "actual_min": 0,
+     "result": "İade"
     },
     {
      "player_id": "4683785",
@@ -34568,9 +34778,9 @@
      "vs": null,
      "opp": "KSU",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 0,
+     "actual_min": 0,
+     "result": "İade"
     },
     {
      "player_id": "5103590",
@@ -34606,9 +34816,9 @@
      "vs": null,
      "opp": "HALL",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 5.0,
+     "actual_min": 32,
+     "result": "Tuttu"
     },
     {
      "player_id": "4712846",
@@ -34644,9 +34854,9 @@
      "vs": null,
      "opp": "HALL",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 6.0,
+     "actual_min": 32,
+     "result": "Tuttu"
     },
     {
      "player_id": "4685685",
@@ -34682,9 +34892,9 @@
      "vs": null,
      "opp": "KSU",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 0.0,
+     "actual_min": 35,
+     "result": "Tutmadı"
     },
     {
      "player_id": "5107148",
@@ -34720,9 +34930,9 @@
      "vs": null,
      "opp": "KSU",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 2.0,
+     "actual_min": 33,
+     "result": "Tuttu"
     }
    ],
    "all": [],
@@ -34739,7 +34949,8 @@
      "model_total": 152.7,
      "model_margin": 7.2,
      "odds_open": 1.61,
-     "result": null
+     "result": "Tutmadı",
+     "final": "KSU 57 – 72 HALL"
     },
     {
      "kind": "total",
@@ -34753,7 +34964,8 @@
      "model_total": 152.7,
      "model_margin": 7.2,
      "odds_open": 1.59,
-     "result": null
+     "result": "Tuttu",
+     "final": "KSU 57 – 72 HALL"
     },
     {
      "kind": "total",
@@ -34767,7 +34979,8 @@
      "model_total": 152.7,
      "model_margin": 7.2,
      "odds_open": 1.61,
-     "result": null
+     "result": "Tutmadı",
+     "final": "KSU 57 – 72 HALL"
     },
     {
      "kind": "total",
@@ -34781,7 +34994,8 @@
      "model_total": 152.7,
      "model_margin": 7.2,
      "odds_open": 1.59,
-     "result": null
+     "result": "Tuttu",
+     "final": "KSU 57 – 72 HALL"
     },
     {
      "kind": "total",
@@ -34795,7 +35009,8 @@
      "model_total": 152.7,
      "model_margin": 7.2,
      "odds_open": 1.6,
-     "result": null
+     "result": "Tutmadı",
+     "final": "KSU 57 – 72 HALL"
     },
     {
      "kind": "total",
@@ -34809,7 +35024,8 @@
      "model_total": 152.7,
      "model_margin": 7.2,
      "odds_open": 1.6,
-     "result": null
+     "result": "Tuttu",
+     "final": "KSU 57 – 72 HALL"
     },
     {
      "kind": "spread",
@@ -34823,7 +35039,8 @@
      "model_total": 152.7,
      "model_margin": 7.2,
      "odds_open": 1.65,
-     "result": null
+     "result": "Tuttu",
+     "final": "KSU 57 – 72 HALL"
     },
     {
      "kind": "spread",
@@ -34837,7 +35054,8 @@
      "model_total": 152.7,
      "model_margin": 7.2,
      "odds_open": 1.55,
-     "result": null
+     "result": "Tutmadı",
+     "final": "KSU 57 – 72 HALL"
     },
     {
      "kind": "spread",
@@ -34851,7 +35069,8 @@
      "model_total": 152.7,
      "model_margin": 7.2,
      "odds_open": 1.59,
-     "result": null
+     "result": "Tuttu",
+     "final": "KSU 57 – 72 HALL"
     },
     {
      "kind": "spread",
@@ -34865,7 +35084,8 @@
      "model_total": 152.7,
      "model_margin": 7.2,
      "odds_open": 1.61,
-     "result": null
+     "result": "Tutmadı",
+     "final": "KSU 57 – 72 HALL"
     },
     {
      "kind": "spread",
@@ -34879,7 +35099,8 @@
      "model_total": 152.7,
      "model_margin": 7.2,
      "odds_open": 1.6,
-     "result": null
+     "result": "Tuttu",
+     "final": "KSU 57 – 72 HALL"
     },
     {
      "kind": "spread",
@@ -34893,7 +35114,8 @@
      "model_total": 152.7,
      "model_margin": 7.2,
      "odds_open": 1.6,
-     "result": null
+     "result": "Tutmadı",
+     "final": "KSU 57 – 72 HALL"
     },
     {
      "kind": "spread",
@@ -34907,7 +35129,8 @@
      "model_total": 152.7,
      "model_margin": 7.2,
      "odds_open": 1.61,
-     "result": null
+     "result": "Tuttu",
+     "final": "KSU 57 – 72 HALL"
     },
     {
      "kind": "spread",
@@ -34921,7 +35144,8 @@
      "model_total": 152.7,
      "model_margin": 7.2,
      "odds_open": 1.59,
-     "result": null
+     "result": "Tutmadı",
+     "final": "KSU 57 – 72 HALL"
     }
    ],
    "game_bets": [],
@@ -35769,17 +35993,17 @@
     "abbr": "UNT",
     "name": "North Texas Mean Green",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/249.png",
-    "score": "0"
+    "score": "76"
    },
    "away": {
     "id": "71",
     "abbr": "BRAD",
     "name": "Bradley Braves",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/71.png",
-    "score": "0"
+    "score": "49"
    },
-   "state": "pre",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "season_type": 2,
    "league": "NCAAB",
    "picks": [
@@ -35817,9 +36041,9 @@
      "vs": null,
      "opp": "UNT",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 0.0,
+     "actual_min": 30,
+     "result": "Tutmadı"
     },
     {
      "player_id": "5183293",
@@ -35855,9 +36079,9 @@
      "vs": null,
      "opp": "BRAD",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 1.0,
+     "actual_min": 30,
+     "result": "Tutmadı"
     },
     {
      "player_id": "5460116",
@@ -35892,9 +36116,9 @@
      "vs": null,
      "opp": "UNT",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 2.0,
+     "actual_min": 21,
+     "result": "Tuttu"
     },
     {
      "player_id": "5241610",
@@ -35930,9 +36154,9 @@
      "vs": null,
      "opp": "BRAD",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 3.0,
+     "actual_min": 18,
+     "result": "Tutmadı"
     },
     {
      "player_id": "5241611",
@@ -35968,9 +36192,9 @@
      "vs": null,
      "opp": "BRAD",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 3.0,
+     "actual_min": 20,
+     "result": "Tuttu"
     },
     {
      "player_id": "4873205",
@@ -36004,9 +36228,9 @@
      "vs": null,
      "opp": "UNT",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 0,
+     "actual_min": 0,
+     "result": "İade"
     },
     {
      "player_id": "4873205",
@@ -36040,9 +36264,9 @@
      "vs": null,
      "opp": "UNT",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 0,
+     "actual_min": 0,
+     "result": "İade"
     },
     {
      "player_id": "5460116",
@@ -36077,9 +36301,9 @@
      "vs": null,
      "opp": "UNT",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 1.0,
+     "actual_min": 21,
+     "result": "Tutmadı"
     }
    ],
    "all": [],
@@ -36096,7 +36320,8 @@
      "model_total": 141.6,
      "model_margin": 0.1,
      "odds_open": 1.64,
-     "result": null
+     "result": "Tutmadı",
+     "final": "BRAD 49 – 76 UNT"
     },
     {
      "kind": "total",
@@ -36110,7 +36335,8 @@
      "model_total": 141.6,
      "model_margin": 0.1,
      "odds_open": 1.56,
-     "result": null
+     "result": "Tuttu",
+     "final": "BRAD 49 – 76 UNT"
     },
     {
      "kind": "total",
@@ -36124,7 +36350,8 @@
      "model_total": 141.6,
      "model_margin": 0.1,
      "odds_open": 1.61,
-     "result": null
+     "result": "Tutmadı",
+     "final": "BRAD 49 – 76 UNT"
     },
     {
      "kind": "total",
@@ -36138,7 +36365,8 @@
      "model_total": 141.6,
      "model_margin": 0.1,
      "odds_open": 1.59,
-     "result": null
+     "result": "Tuttu",
+     "final": "BRAD 49 – 76 UNT"
     },
     {
      "kind": "total",
@@ -36152,7 +36380,8 @@
      "model_total": 141.6,
      "model_margin": 0.1,
      "odds_open": 1.62,
-     "result": null
+     "result": "Tutmadı",
+     "final": "BRAD 49 – 76 UNT"
     },
     {
      "kind": "total",
@@ -36166,7 +36395,8 @@
      "model_total": 141.6,
      "model_margin": 0.1,
      "odds_open": 1.58,
-     "result": null
+     "result": "Tuttu",
+     "final": "BRAD 49 – 76 UNT"
     },
     {
      "kind": "total",
@@ -36180,7 +36410,8 @@
      "model_total": 141.6,
      "model_margin": 0.1,
      "odds_open": 1.57,
-     "result": null
+     "result": "Tutmadı",
+     "final": "BRAD 49 – 76 UNT"
     },
     {
      "kind": "total",
@@ -36194,7 +36425,8 @@
      "model_total": 141.6,
      "model_margin": 0.1,
      "odds_open": 1.63,
-     "result": null
+     "result": "Tuttu",
+     "final": "BRAD 49 – 76 UNT"
     },
     {
      "kind": "spread",
@@ -36208,7 +36440,8 @@
      "model_total": 141.6,
      "model_margin": 0.1,
      "odds_open": 1.65,
-     "result": null
+     "result": "Tuttu",
+     "final": "BRAD 49 – 76 UNT"
     },
     {
      "kind": "spread",
@@ -36222,7 +36455,8 @@
      "model_total": 141.6,
      "model_margin": 0.1,
      "odds_open": 1.55,
-     "result": null
+     "result": "Tutmadı",
+     "final": "BRAD 49 – 76 UNT"
     },
     {
      "kind": "spread",
@@ -36236,7 +36470,8 @@
      "model_total": 141.6,
      "model_margin": 0.1,
      "odds_open": 1.55,
-     "result": null
+     "result": "Tuttu",
+     "final": "BRAD 49 – 76 UNT"
     },
     {
      "kind": "spread",
@@ -36250,7 +36485,8 @@
      "model_total": 141.6,
      "model_margin": 0.1,
      "odds_open": 1.65,
-     "result": null
+     "result": "Tutmadı",
+     "final": "BRAD 49 – 76 UNT"
     }
    ],
    "game_bets": [],
@@ -37141,17 +37377,17 @@
     "abbr": "RICE",
     "name": "Rice Owls",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/242.png",
-    "score": "0"
+    "score": "79"
    },
    "away": {
     "id": "2534",
     "abbr": "SHSU",
     "name": "Sam Houston Bearkats",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2534.png",
-    "score": "0"
+    "score": "71"
    },
-   "state": "pre",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "season_type": 2,
    "league": "NCAAB",
    "picks": [
@@ -37189,9 +37425,9 @@
      "vs": null,
      "opp": "SHSU",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 0.0,
+     "actual_min": 25,
+     "result": "Tutmadı"
     },
     {
      "player_id": "4873102",
@@ -37225,9 +37461,9 @@
      "vs": null,
      "opp": "RICE",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 3.0,
+     "actual_min": 15,
+     "result": "Tuttu"
     },
     {
      "player_id": "5177125",
@@ -37263,9 +37499,9 @@
      "vs": null,
      "opp": "SHSU",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 3.0,
+     "actual_min": 23,
+     "result": "Tuttu"
     },
     {
      "player_id": "5144088",
@@ -37301,9 +37537,9 @@
      "vs": null,
      "opp": "SHSU",
      "confidence": "Orta Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 0,
+     "actual_min": 0,
+     "result": "İade"
     },
     {
      "player_id": "5060702",
@@ -37339,9 +37575,9 @@
      "vs": null,
      "opp": "RICE",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 2.0,
+     "actual_min": 31,
+     "result": "Tutmadı"
     },
     {
      "player_id": "5327884",
@@ -37376,9 +37612,9 @@
      "vs": null,
      "opp": "SHSU",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 2.0,
+     "actual_min": 27,
+     "result": "Tuttu"
     },
     {
      "player_id": "4873102",
@@ -37412,9 +37648,9 @@
      "vs": null,
      "opp": "RICE",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 6.0,
+     "actual_min": 15,
+     "result": "Tutmadı"
     },
     {
      "player_id": "5312069",
@@ -37450,9 +37686,9 @@
      "vs": null,
      "opp": "SHSU",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 10.0,
+     "actual_min": 21,
+     "result": "Tuttu"
     }
    ],
    "all": [],
@@ -37469,7 +37705,8 @@
      "model_total": 156.8,
      "model_margin": 3.2,
      "odds_open": 1.59,
-     "result": null
+     "result": "Tutmadı",
+     "final": "SHSU 71 – 79 RICE"
     },
     {
      "kind": "total",
@@ -37483,7 +37720,8 @@
      "model_total": 156.8,
      "model_margin": 3.2,
      "odds_open": 1.61,
-     "result": null
+     "result": "Tuttu",
+     "final": "SHSU 71 – 79 RICE"
     },
     {
      "kind": "total",
@@ -37497,7 +37735,8 @@
      "model_total": 156.8,
      "model_margin": 3.2,
      "odds_open": 1.57,
-     "result": null
+     "result": "Tutmadı",
+     "final": "SHSU 71 – 79 RICE"
     },
     {
      "kind": "total",
@@ -37511,7 +37750,8 @@
      "model_total": 156.8,
      "model_margin": 3.2,
      "odds_open": 1.63,
-     "result": null
+     "result": "Tuttu",
+     "final": "SHSU 71 – 79 RICE"
     },
     {
      "kind": "total",
@@ -37525,7 +37765,8 @@
      "model_total": 156.8,
      "model_margin": 3.2,
      "odds_open": 1.63,
-     "result": null
+     "result": "Tutmadı",
+     "final": "SHSU 71 – 79 RICE"
     },
     {
      "kind": "total",
@@ -37539,7 +37780,8 @@
      "model_total": 156.8,
      "model_margin": 3.2,
      "odds_open": 1.57,
-     "result": null
+     "result": "Tuttu",
+     "final": "SHSU 71 – 79 RICE"
     },
     {
      "kind": "total",
@@ -37553,7 +37795,8 @@
      "model_total": 156.8,
      "model_margin": 3.2,
      "odds_open": 1.57,
-     "result": null
+     "result": "Tutmadı",
+     "final": "SHSU 71 – 79 RICE"
     },
     {
      "kind": "total",
@@ -37567,7 +37810,8 @@
      "model_total": 156.8,
      "model_margin": 3.2,
      "odds_open": 1.63,
-     "result": null
+     "result": "Tuttu",
+     "final": "SHSU 71 – 79 RICE"
     },
     {
      "kind": "spread",
@@ -37581,7 +37825,8 @@
      "model_total": 156.8,
      "model_margin": 3.2,
      "odds_open": 1.6,
-     "result": null
+     "result": "Tuttu",
+     "final": "SHSU 71 – 79 RICE"
     },
     {
      "kind": "spread",
@@ -37595,7 +37840,8 @@
      "model_total": 156.8,
      "model_margin": 3.2,
      "odds_open": 1.6,
-     "result": null
+     "result": "Tutmadı",
+     "final": "SHSU 71 – 79 RICE"
     }
    ],
    "game_bets": [],
@@ -38546,17 +38792,17 @@
     "abbr": "NORF",
     "name": "Norfolk State Spartans",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2450.png",
-    "score": "0"
+    "score": "70"
    },
    "away": {
     "id": "50",
     "abbr": "FAMU",
     "name": "Florida A&M Rattlers",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/50.png",
-    "score": "0"
+    "score": "59"
    },
-   "state": "pre",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "season_type": 2,
    "league": "NCAAB",
    "picks": [
@@ -38592,9 +38838,9 @@
      "vs": null,
      "opp": "NORF",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 3.0,
+     "actual_min": 30,
+     "result": "Tuttu"
     },
     {
      "player_id": "4897213",
@@ -38630,9 +38876,9 @@
      "vs": null,
      "opp": "FAMU",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 8.0,
+     "actual_min": 28,
+     "result": "Tuttu"
     },
     {
      "player_id": "5144482",
@@ -38668,9 +38914,9 @@
      "vs": null,
      "opp": "FAMU",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 1.0,
+     "actual_min": 32,
+     "result": "Tutmadı"
     },
     {
      "player_id": "5314870",
@@ -38706,9 +38952,9 @@
      "vs": null,
      "opp": "FAMU",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 9.0,
+     "actual_min": 34,
+     "result": "Tuttu"
     },
     {
      "player_id": "5144482",
@@ -38744,9 +38990,9 @@
      "vs": null,
      "opp": "FAMU",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 1.0,
+     "actual_min": 32,
+     "result": "Tutmadı"
     },
     {
      "player_id": "5105593",
@@ -38782,9 +39028,9 @@
      "vs": null,
      "opp": "NORF",
      "confidence": "Orta Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 0,
+     "actual_min": 0,
+     "result": "İade"
     },
     {
      "player_id": "5313144",
@@ -38820,9 +39066,9 @@
      "vs": null,
      "opp": "NORF",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 4.0,
+     "actual_min": 38,
+     "result": "Tuttu"
     },
     {
      "player_id": "5240880",
@@ -38858,9 +39104,9 @@
      "vs": null,
      "opp": "NORF",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 3.0,
+     "actual_min": 30,
+     "result": "Tuttu"
     }
    ],
    "all": [],
@@ -38877,7 +39123,8 @@
      "model_total": 145.0,
      "model_margin": 0.9,
      "odds_open": 1.58,
-     "result": null
+     "result": "Tutmadı",
+     "final": "FAMU 59 – 70 NORF"
     },
     {
      "kind": "total",
@@ -38891,7 +39138,8 @@
      "model_total": 145.0,
      "model_margin": 0.9,
      "odds_open": 1.62,
-     "result": null
+     "result": "Tuttu",
+     "final": "FAMU 59 – 70 NORF"
     },
     {
      "kind": "total",
@@ -38905,7 +39153,8 @@
      "model_total": 145.0,
      "model_margin": 0.9,
      "odds_open": 1.62,
-     "result": null
+     "result": "Tutmadı",
+     "final": "FAMU 59 – 70 NORF"
     },
     {
      "kind": "total",
@@ -38919,7 +39168,8 @@
      "model_total": 145.0,
      "model_margin": 0.9,
      "odds_open": 1.58,
-     "result": null
+     "result": "Tuttu",
+     "final": "FAMU 59 – 70 NORF"
     },
     {
      "kind": "total",
@@ -38933,7 +39183,8 @@
      "model_total": 145.0,
      "model_margin": 0.9,
      "odds_open": 1.57,
-     "result": null
+     "result": "Tutmadı",
+     "final": "FAMU 59 – 70 NORF"
     },
     {
      "kind": "total",
@@ -38947,7 +39198,8 @@
      "model_total": 145.0,
      "model_margin": 0.9,
      "odds_open": 1.63,
-     "result": null
+     "result": "Tuttu",
+     "final": "FAMU 59 – 70 NORF"
     },
     {
      "kind": "spread",
@@ -38961,7 +39213,8 @@
      "model_total": 145.0,
      "model_margin": 0.9,
      "odds_open": 1.55,
-     "result": null
+     "result": "Tuttu",
+     "final": "FAMU 59 – 70 NORF"
     },
     {
      "kind": "spread",
@@ -38975,7 +39228,8 @@
      "model_total": 145.0,
      "model_margin": 0.9,
      "odds_open": 1.65,
-     "result": null
+     "result": "Tutmadı",
+     "final": "FAMU 59 – 70 NORF"
     },
     {
      "kind": "spread",
@@ -38989,7 +39243,8 @@
      "model_total": 145.0,
      "model_margin": 0.9,
      "odds_open": 1.64,
-     "result": null
+     "result": "Tuttu",
+     "final": "FAMU 59 – 70 NORF"
     },
     {
      "kind": "spread",
@@ -39003,7 +39258,8 @@
      "model_total": 145.0,
      "model_margin": 0.9,
      "odds_open": 1.56,
-     "result": null
+     "result": "Tutmadı",
+     "final": "FAMU 59 – 70 NORF"
     },
     {
      "kind": "spread",
@@ -39017,7 +39273,8 @@
      "model_total": 145.0,
      "model_margin": 0.9,
      "odds_open": 1.65,
-     "result": null
+     "result": "Tuttu",
+     "final": "FAMU 59 – 70 NORF"
     },
     {
      "kind": "spread",
@@ -39031,7 +39288,8 @@
      "model_total": 145.0,
      "model_margin": 0.9,
      "odds_open": 1.55,
-     "result": null
+     "result": "Tutmadı",
+     "final": "FAMU 59 – 70 NORF"
     }
    ],
    "game_bets": [],
@@ -39769,17 +40027,17 @@
     "abbr": "LMU",
     "name": "Loyola Marymount Lions",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2351.png",
-    "score": "0"
+    "score": "56"
    },
    "away": {
     "id": "62",
     "abbr": "HAW",
     "name": "Hawai'i Rainbow Warriors",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/62.png",
-    "score": "0"
+    "score": "61"
    },
-   "state": "pre",
-   "completed": false,
+   "state": "post",
+   "completed": true,
    "season_type": 2,
    "league": "NCAAB",
    "picks": [
@@ -39814,9 +40072,9 @@
      "vs": null,
      "opp": "LMU",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 0.0,
+     "actual_min": 11,
+     "result": "Tutmadı"
     },
     {
      "player_id": "5144106",
@@ -39852,9 +40110,9 @@
      "vs": null,
      "opp": "HAW",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 3.0,
+     "actual_min": 32,
+     "result": "Tuttu"
     },
     {
      "player_id": "5177731",
@@ -39887,9 +40145,9 @@
      "vs": null,
      "opp": "LMU",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 4.0,
+     "actual_min": 11,
+     "result": "Tuttu"
     },
     {
      "player_id": "5143601",
@@ -39925,9 +40183,9 @@
      "vs": null,
      "opp": "HAW",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 4.0,
+     "actual_min": 30,
+     "result": "Tuttu"
     },
     {
      "player_id": "5144106",
@@ -39963,9 +40221,9 @@
      "vs": null,
      "opp": "HAW",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 3.0,
+     "actual_min": 32,
+     "result": "Tuttu"
     },
     {
      "player_id": "5242262",
@@ -40004,9 +40262,9 @@
      ],
      "opp": "HAW",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 0.0,
+     "actual_min": 30,
+     "result": "Tutmadı"
     },
     {
      "player_id": "4872743",
@@ -40042,9 +40300,9 @@
      "vs": null,
      "opp": "HAW",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 21.0,
+     "actual_min": 23,
+     "result": "Tuttu"
     },
     {
      "player_id": "5143601",
@@ -40080,9 +40338,9 @@
      "vs": null,
      "opp": "HAW",
      "confidence": "Yüksek Güven",
-     "actual": null,
-     "actual_min": null,
-     "result": null
+     "actual": 8.0,
+     "actual_min": 30,
+     "result": "Tutmadı"
     }
    ],
    "all": [],
@@ -40099,7 +40357,8 @@
      "model_total": 149.1,
      "model_margin": 5.4,
      "odds_open": 1.57,
-     "result": null
+     "result": "Tutmadı",
+     "final": "HAW 61 – 56 LMU"
     },
     {
      "kind": "total",
@@ -40113,7 +40372,8 @@
      "model_total": 149.1,
      "model_margin": 5.4,
      "odds_open": 1.63,
-     "result": null
+     "result": "Tuttu",
+     "final": "HAW 61 – 56 LMU"
     },
     {
      "kind": "total",
@@ -40127,7 +40387,8 @@
      "model_total": 149.1,
      "model_margin": 5.4,
      "odds_open": 1.59,
-     "result": null
+     "result": "Tutmadı",
+     "final": "HAW 61 – 56 LMU"
     },
     {
      "kind": "total",
@@ -40141,7 +40402,8 @@
      "model_total": 149.1,
      "model_margin": 5.4,
      "odds_open": 1.61,
-     "result": null
+     "result": "Tuttu",
+     "final": "HAW 61 – 56 LMU"
     },
     {
      "kind": "total",
@@ -40155,7 +40417,8 @@
      "model_total": 149.1,
      "model_margin": 5.4,
      "odds_open": 1.61,
-     "result": null
+     "result": "Tutmadı",
+     "final": "HAW 61 – 56 LMU"
     },
     {
      "kind": "total",
@@ -40169,7 +40432,8 @@
      "model_total": 149.1,
      "model_margin": 5.4,
      "odds_open": 1.59,
-     "result": null
+     "result": "Tuttu",
+     "final": "HAW 61 – 56 LMU"
     },
     {
      "kind": "spread",
@@ -40183,7 +40447,8 @@
      "model_total": 149.1,
      "model_margin": 5.4,
      "odds_open": 1.64,
-     "result": null
+     "result": "Tutmadı",
+     "final": "HAW 61 – 56 LMU"
     },
     {
      "kind": "spread",
@@ -40197,7 +40462,8 @@
      "model_total": 149.1,
      "model_margin": 5.4,
      "odds_open": 1.56,
-     "result": null
+     "result": "Tuttu",
+     "final": "HAW 61 – 56 LMU"
     },
     {
      "kind": "spread",
@@ -40211,7 +40477,8 @@
      "model_total": 149.1,
      "model_margin": 5.4,
      "odds_open": 1.64,
-     "result": null
+     "result": "Tutmadı",
+     "final": "HAW 61 – 56 LMU"
     },
     {
      "kind": "spread",
@@ -40225,7 +40492,8 @@
      "model_total": 149.1,
      "model_margin": 5.4,
      "odds_open": 1.56,
-     "result": null
+     "result": "Tuttu",
+     "final": "HAW 61 – 56 LMU"
     },
     {
      "kind": "spread",
@@ -40239,7 +40507,8 @@
      "model_total": 149.1,
      "model_margin": 5.4,
      "odds_open": 1.57,
-     "result": null
+     "result": "Tutmadı",
+     "final": "HAW 61 – 56 LMU"
     },
     {
      "kind": "spread",
@@ -40253,7 +40522,8 @@
      "model_total": 149.1,
      "model_margin": 5.4,
      "odds_open": 1.63,
-     "result": null
+     "result": "Tuttu",
+     "final": "HAW 61 – 56 LMU"
     },
     {
      "kind": "spread",
@@ -40267,7 +40537,8 @@
      "model_total": 149.1,
      "model_margin": 5.4,
      "odds_open": 1.55,
-     "result": null
+     "result": "Tutmadı",
+     "final": "HAW 61 – 56 LMU"
     },
     {
      "kind": "spread",
@@ -40281,7 +40552,8 @@
      "model_total": 149.1,
      "model_margin": 5.4,
      "odds_open": 1.65,
-     "result": null
+     "result": "Tuttu",
+     "final": "HAW 61 – 56 LMU"
     }
    ],
    "game_bets": [],
