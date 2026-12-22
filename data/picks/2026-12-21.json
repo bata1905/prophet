@@ -90676,8 +90676,8 @@
      "prob_market": 0.4988,
      "prob_model": 0.565,
      "edge": 0.015,
-     "result": null,
-     "actual": null,
+     "result": "Tutmadı",
+     "actual": 81.0,
      "season": 2026
     },
     {
@@ -90690,8 +90690,8 @@
      "prob_market": 0.5272,
      "prob_model": 0.6488,
      "edge": 0.0261,
-     "result": null,
-     "actual": null,
+     "result": "Tutmadı",
+     "actual": 4.0,
      "season": 2026
     },
     {
@@ -90704,8 +90704,8 @@
      "prob_market": 0.5021,
      "prob_model": 0.5324,
      "edge": 0.0068,
-     "result": null,
-     "actual": null,
+     "result": "Tutmadı",
+     "actual": 43.0,
      "season": 2026
     },
     {
@@ -90718,8 +90718,8 @@
      "prob_market": 0.3298,
      "prob_model": 0.3802,
      "edge": 0.0173,
-     "result": null,
-     "actual": null,
+     "result": "Tutmadı",
+     "actual": 0.0,
      "season": 2026
     },
     {
@@ -90732,8 +90732,8 @@
      "prob_market": 0.4935,
      "prob_model": 0.6088,
      "edge": 0.0264,
-     "result": null,
-     "actual": null,
+     "result": "Tuttu",
+     "actual": 22.0,
      "season": 2026
     },
     {
@@ -90746,8 +90746,8 @@
      "prob_market": 0.1633,
      "prob_model": 0.4895,
      "edge": 0.2256,
-     "result": null,
-     "actual": null,
+     "result": "Tutmadı",
+     "actual": 0.0,
      "season": 2026
     },
     {
@@ -90760,8 +90760,8 @@
      "prob_market": 0.5516,
      "prob_model": 0.6441,
      "edge": 0.019,
-     "result": null,
-     "actual": null,
+     "result": "Tuttu",
+     "actual": 5.0,
      "season": 2026
     },
     {
@@ -90774,8 +90774,8 @@
      "prob_market": 0.5,
      "prob_model": 0.6421,
      "edge": 0.0321,
-     "result": null,
-     "actual": null,
+     "result": "Tuttu",
+     "actual": 33.0,
      "season": 2026
     },
     {
@@ -90788,8 +90788,8 @@
      "prob_market": 0.1463,
      "prob_model": 0.1564,
      "edge": 0.0077,
-     "result": null,
-     "actual": null,
+     "result": "Tutmadı",
+     "actual": 0.0,
      "season": 2026
     },
     {
@@ -90802,8 +90802,8 @@
      "prob_market": 0.5486,
      "prob_model": 0.6059,
      "edge": 0.0118,
-     "result": null,
-     "actual": null,
+     "result": "Tuttu",
+     "actual": 5.0,
      "season": 2026
     },
     {
@@ -90816,8 +90816,8 @@
      "prob_market": 0.4995,
      "prob_model": 0.6579,
      "edge": 0.0358,
-     "result": null,
-     "actual": null,
+     "result": "Tuttu",
+     "actual": 40.0,
      "season": 2026
     },
     {
@@ -90830,8 +90830,8 @@
      "prob_market": 0.1344,
      "prob_model": 0.1443,
      "edge": 0.0083,
-     "result": null,
-     "actual": null,
+     "result": "Tuttu",
+     "actual": 1.0,
      "season": 2026
     },
     {
@@ -90844,8 +90844,8 @@
      "prob_market": 0.4483,
      "prob_model": 0.6023,
      "edge": 0.0388,
-     "result": null,
-     "actual": null,
+     "result": "Tutmadı",
+     "actual": 2.0,
      "season": 2026
     },
     {
@@ -90858,8 +90858,8 @@
      "prob_market": 0.0914,
      "prob_model": 0.1687,
      "edge": 0.0956,
-     "result": null,
-     "actual": null,
+     "result": "Tutmadı",
+     "actual": 0.0,
      "season": 2026
     },
     {
@@ -90872,8 +90872,8 @@
      "prob_market": 0.5367,
      "prob_model": 0.5389,
      "edge": 0.0005,
-     "result": null,
-     "actual": null,
+     "result": "Tutmadı",
+     "actual": 3.0,
      "season": 2026
     },
     {
@@ -90886,8 +90886,8 @@
      "prob_market": 0.1197,
      "prob_model": 0.1675,
      "edge": 0.0451,
-     "result": null,
-     "actual": null,
+     "result": "Tutmadı",
+     "actual": 0.0,
      "season": 2026
     },
     {
@@ -90900,8 +90900,8 @@
      "prob_market": 0.498,
      "prob_model": 0.6757,
      "edge": 0.0403,
-     "result": null,
-     "actual": null,
+     "result": "Tutmadı",
+     "actual": 109.0,
      "season": 2026
     },
     {
@@ -90914,8 +90914,8 @@
      "prob_market": 0.4978,
      "prob_model": 0.5143,
      "edge": 0.0037,
-     "result": null,
-     "actual": null,
+     "result": "Tuttu",
+     "actual": 0.0,
      "season": 2026
     },
     {
@@ -90928,8 +90928,8 @@
      "prob_market": 0.5,
      "prob_model": 0.523,
      "edge": 0.0052,
-     "result": null,
-     "actual": null,
+     "result": "Tutmadı",
+     "actual": 113.0,
      "season": 2026
     },
     {
@@ -90942,8 +90942,8 @@
      "prob_market": 0.5342,
      "prob_model": 0.6138,
      "edge": 0.0168,
-     "result": null,
-     "actual": null,
+     "result": "Tutmadı",
+     "actual": 1.0,
      "season": 2026
     },
     {
@@ -90956,8 +90956,8 @@
      "prob_market": 0.1591,
      "prob_model": 0.3953,
      "edge": 0.1679,
-     "result": null,
-     "actual": null,
+     "result": "Tutmadı",
+     "actual": 0.0,
      "season": 2026
     },
     {
@@ -90970,8 +90970,8 @@
      "prob_market": 0.5461,
      "prob_model": 0.6372,
      "edge": 0.0189,
-     "result": null,
-     "actual": null,
+     "result": "Tuttu",
+     "actual": 5.0,
      "season": 2026
     },
     {
@@ -90984,8 +90984,8 @@
      "prob_market": 0.4981,
      "prob_model": 0.6522,
      "edge": 0.035,
-     "result": null,
-     "actual": null,
+     "result": "Tuttu",
+     "actual": 62.0,
      "season": 2026
     },
     {
@@ -90998,8 +90998,8 @@
      "prob_market": 0.3074,
      "prob_model": 0.3245,
      "edge": 0.0063,
-     "result": null,
-     "actual": null,
+     "result": "Tutmadı",
+     "actual": 0.0,
      "season": 2026
     },
     {
@@ -91012,8 +91012,8 @@
      "prob_market": 0.4345,
      "prob_model": 0.534,
      "edge": 0.0259,
-     "result": null,
-     "actual": null,
+     "result": "Tuttu",
+     "actual": 1.0,
      "season": 2026
     },
     {
@@ -91026,8 +91026,8 @@
      "prob_market": 0.4935,
      "prob_model": 0.5407,
      "edge": 0.0108,
-     "result": null,
-     "actual": null,
+     "result": "Tuttu",
+     "actual": 6.0,
      "season": 2026
     },
     {
@@ -91040,8 +91040,8 @@
      "prob_market": 0.7321,
      "prob_model": 0.8146,
      "edge": 0.0127,
-     "result": null,
-     "actual": null,
+     "result": "Tuttu",
+     "actual": 0.0,
      "season": 2026
     },
     {
@@ -91054,8 +91054,8 @@
      "prob_market": 0.4359,
      "prob_model": 0.5689,
      "edge": 0.0345,
-     "result": null,
-     "actual": null,
+     "result": "Tutmadı",
+     "actual": 2.0,
      "season": 2026
     },
     {
@@ -91068,8 +91068,8 @@
      "prob_market": 0.5067,
      "prob_model": 0.647,
      "edge": 0.0313,
-     "result": null,
-     "actual": null,
+     "result": "Tutmadı",
+     "actual": 7.0,
      "season": 2026
     },
     {
@@ -91082,8 +91082,8 @@
      "prob_market": 0.7517,
      "prob_model": 0.7765,
      "edge": 0.0037,
-     "result": null,
-     "actual": null,
+     "result": "Tuttu",
+     "actual": 0.0,
      "season": 2026
     }
    ],
